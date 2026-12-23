@@ -1,5 +1,6 @@
 # 文件分类与复现范围
 
+本文中的源码、数据和命令路径均相对于仓库内的`robot_rag_agent/`工程目录。
 ## 当前应用入口
 
 `api.py`启动HTTP与网页服务；`rag_service.py`统一处理会话、改写、问答、保存；`agent_service.py`、`agent_tools.py`提供Agent路径。固定流程仍保留在`rag_chat.py`及rag_service的pipeline分支中。
@@ -25,7 +26,7 @@
 
 `main.py`、`llm_client.py`、`embedding_demo.py`、`semantic_search.py`、`vector_utils.py`保留学习过程，不是当前网页服务的启动入口。main.py依赖早期手工编写的data/knowledge.json，本版没有提供该早期数据；不要用运行main.py判断当前应用是否启动成功。
 
-保留文件位置可避免破坏原相对路径和历史源码指纹。没有为美化目录而迁移业务代码。
+完整工程整体归入robot_rag_agent/；工程内部位置和源码字节不变，保留相对路径及历史源码指纹。
 
 ## 配置与依赖
 

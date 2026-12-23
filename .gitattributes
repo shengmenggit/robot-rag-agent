@@ -1,8 +1,8 @@
 # Preserve byte fingerprints used by the archived evaluation scripts.
 *.py -text
-data/processed/*.json -text
-data/evaluation/*.json -text
-data/evaluation/reference/*.json -text
+robot_rag_agent/data/processed/*.json -text
+robot_rag_agent/data/evaluation/*.json -text
+robot_rag_agent/data/evaluation/reference/*.json -text
 *.md text eol=lf
 *.txt text eol=lf
 .env.example text eol=lf

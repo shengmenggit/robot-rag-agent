@@ -4,6 +4,15 @@
 
 > 本版已归档应用源码、109个知识块、评测题集和开发环境依赖记录。功能在开发者Windows电脑上运行验证；发布整理时完成语法、数据重建与历史指标复核，尚未在全新机器重跑模型和数据库链路。
 
+## 目录入口
+
+| 入口 | 内容 |
+| --- | --- |
+| [robot_rag_agent/](robot_rag_agent/) | 完整工程：源码、网页、数据、依赖和配置样例 |
+| [docs/](docs/) | 架构、评测、演示及发布核对 |
+
+运行命令均在`robot_rag_agent/`工程目录内执行。工程内部相对路径保持一致，源码内容未因目录整理而修改。
+
 ## 功能
 
 - 两份官方说明书，109个知识块：S8为57个，Q5 Pro为52个。
@@ -64,7 +73,7 @@ SSE展示处理阶段，当前没有逐字输出答案。项目没有训练上�
 
 ```powershell
 git clone https://github.com/shengmenggit/robot-rag-agent.git
-Set-Location robot-rag-agent
+Set-Location robot-rag-agent\robot_rag_agent
 py -3.13 -m venv .venv
 ```
 

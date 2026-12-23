@@ -19,9 +19,9 @@ __pycache__/
 # 模型、缓存与本机数据库
 .cache/
 models/
-data/chroma/
-data/query_cache/
-data/evaluation/query_cache/
+robot_rag_agent/data/chroma/
+robot_rag_agent/data/query_cache/
+robot_rag_agent/data/evaluation/query_cache/
 *.safetensors
 *.pt
 *.pth
@@ -33,10 +33,10 @@ data/evaluation/query_cache/
 
 # 原始运行记录可能包含会话标识，仅发布汇总
 # 数据集与processed知识块不在本规则的忽略范围内
-data/evaluation/reports/
+robot_rag_agent/data/evaluation/reports/
 
 # 原始PDF通过官方链接获取
-data/raw/*.pdf
+robot_rag_agent/data/raw/*.pdf
 
 # 临时压缩包与操作系统文件
 *.zip
