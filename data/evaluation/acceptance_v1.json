@@ -1,0 +1,1816 @@
+{
+  "dataset_version": "robot_support_acceptance_v1",
+  "split": "test",
+  "knowledge_sha256": "2f20872e3ff2964328fdd435421ef97943715beade47e94957056751daa35de1",
+  "knowledge_count": 109,
+  "scope": "两份当前说明书；人工构建用例；同主题不同型号对照；未评测多轮历史",
+  "evidence_rule": "每组命中任意一个编号即可；回答完整需要覆盖全部证据组。",
+  "retrieval_denominator": 80,
+  "cases": [
+    {
+      "product_model": "S8",
+      "question": "开始清扫前，地上的电线和易碎品应该怎么处理？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "收好电线、散落物，移走不稳定、易碎、贵重或危险物品。",
+      "evidence_groups": [
+        {
+          "quote": "Tidy cables and loose items from the ground and move any unstable, fragile, precious, or dangerous items",
+          "ids": [
+            "S8-P7-C1"
+          ]
+        }
+      ],
+      "id": "TEST001",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "机器人要在有跌落风险的高处使用，应该增加什么防护？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "使用牢固的物理屏障防止意外跌落。",
+      "evidence_groups": [
+        {
+          "quote": "always use a secure physical barrier to prevent accidental falls",
+          "ids": [
+            "S8-P7-C1",
+            "S8-P7-C2"
+          ]
+        }
+      ],
+      "id": "TEST002",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "地上有还在燃烧的烟头，可以让机器人直接清扫吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不能清扫燃烧物，例如烟头。",
+      "evidence_groups": [
+        {
+          "quote": "Do not use the product on burning objects (such as cigarette butts).",
+          "ids": [
+            "S8-P5-C2"
+          ]
+        }
+      ],
+      "id": "TEST003",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "碎玻璃和钉子能让机器人吸走吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不能用来清扫玻璃、钉子等坚硬或尖锐物。",
+      "evidence_groups": [
+        {
+          "quote": "Do not use the product to clean hard or sharp objects",
+          "ids": [
+            "S8-P5-C2"
+          ]
+        }
+      ],
+      "id": "TEST004",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "机器人停着时，可以让孩子坐在上面吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "无论运行与否，都不能把物品、儿童或宠物放在机器人上。",
+      "evidence_groups": [
+        {
+          "quote": "Do not place any object (including children and pets) on the product, whether it is in operation or not.",
+          "ids": [
+            "S8-P5-C2"
+          ]
+        }
+      ],
+      "id": "TEST005",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "准备清洁维护设备前，电源方面要做什么？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "关闭设备并拔掉插头。",
+      "evidence_groups": [
+        {
+          "quote": "must be switched off and the plug must be removed from the socket outlet when not in use, before cleaning or maintaining the product.",
+          "ids": [
+            "S8-P5-C3"
+          ]
+        }
+      ],
+      "id": "TEST006",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "第一次让机器人清扫，需要有人跟着观察吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "首次使用应跟随整个清扫路线，观察潜在问题。",
+      "evidence_groups": [
+        {
+          "quote": "follow it throughout its whole cleaning route and watch for potential problems.",
+          "ids": [
+            "S8-P7-C4"
+          ]
+        }
+      ],
+      "id": "TEST007",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "充电座两侧和正前方分别要留出多少空间？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "两侧至少0.5米，前方超过1.5米。",
+      "evidence_groups": [
+        {
+          "quote": "Allow at least 0.5m (1.6ft) of clearance on each side, and more than 1.5m (4.9ft) in front",
+          "ids": [
+            "S8-P7-C6"
+          ]
+        }
+      ],
+      "id": "TEST008",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "为什么充电座不能放在阳光直射处，也不能挡住定位信标？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "可能导致机器人无法自动回到充电座。",
+      "evidence_groups": [
+        {
+          "quote": "Do not place the Charging Dock in places that are directly exposed to sunlight, or block the Location Beacon.",
+          "ids": [
+            "S8-P7-C7"
+          ]
+        },
+        {
+          "quote": "Otherwise the robot may not be able to automatically return to the Charging Dock.",
+          "ids": [
+            "S8-P7-C7"
+          ]
+        }
+      ],
+      "id": "TEST009",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "充电座通电时和机器人正在充电时，座上的指示灯有什么区别？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "充电座通电时亮，机器人充电时熄灭。",
+      "evidence_groups": [
+        {
+          "quote": "The Charging Dock indicator is on when the Charging Dock is electrified, and off when the robot is charging.",
+          "ids": [
+            "S8-P7-C7"
+          ]
+        }
+      ],
+      "id": "TEST010",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "家里是木地板，充电座附近需要放防潮垫吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "木地板上应放置防潮垫。",
+      "evidence_groups": [
+        {
+          "quote": "Always place the Moisture-Proof Mat on wooden floors.",
+          "ids": [
+            "S8-P7-C5",
+            "S8-P7-C6"
+          ]
+        }
+      ],
+      "id": "TEST011",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "这个型号可以连接哪两个手机应用？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "支持Roborock和Xiaomi Home。",
+      "evidence_groups": [
+        {
+          "quote": "This robot supports both Roborock and Xiaomi Home apps.",
+          "ids": [
+            "S8-P8-C4"
+          ]
+        }
+      ],
+      "id": "TEST012",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "家里只有5GHz无线网络，这个型号可以直接连吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "只支持2.4GHz WiFi，不能直接连接仅5GHz网络。",
+      "evidence_groups": [
+        {
+          "quote": "Only 2.4 GHz WiFi is supported.",
+          "ids": [
+            "S8-P8-C7"
+          ]
+        }
+      ],
+      "id": "TEST013",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "机器人放在座上充电时，能不能直接关机？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "充电时不能关机。",
+      "evidence_groups": [
+        {
+          "quote": "The robot cannot be turned off when it is being charged.",
+          "ids": [
+            "S8-P8-C5"
+          ]
+        }
+      ],
+      "id": "TEST014",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "换了路由器密码后连接不上，说明书建议怎样重新配网？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "重置WiFi，然后把机器人作为新设备添加。",
+      "evidence_groups": [
+        {
+          "quote": "reset the WiFi and add your robot as a new device.",
+          "ids": [
+            "S8-P8-C6"
+          ]
+        }
+      ],
+      "id": "TEST015",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "第一次使用拖地功能前，地面建议先吸尘几遍？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "至少吸尘三遍，避免首次拖地积垢过多。",
+      "evidence_groups": [
+        {
+          "quote": "floors should be vacuumed at least three times before mopping.",
+          "ids": [
+            "S8-P8-C4"
+          ]
+        }
+      ],
+      "id": "TEST016",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "水箱里要加清洁剂，说明书对品牌有什么要求？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "水箱只使用Roborock品牌地板清洁剂，防止腐蚀或损坏。",
+      "evidence_groups": [
+        {
+          "quote": "only use the Roborock branded floor cleaner in the water tank.",
+          "ids": [
+            "S8-P8-C2"
+          ]
+        }
+      ],
+      "id": "TEST017",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "往水箱加热水可以吗，为什么？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不要使用热水，以免水箱变形。",
+      "evidence_groups": [
+        {
+          "quote": "Do not use hot water as this may cause the tank to deform.",
+          "ids": [
+            "S8-P8-C2"
+          ]
+        }
+      ],
+      "id": "TEST018",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "安装拖布前，要先把拖布处理到什么湿度？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "先打湿并拧到不再滴水。",
+      "evidence_groups": [
+        {
+          "quote": "Dampen the mop cloth and wring it until it stops dripping.",
+          "ids": [
+            "S8-P8-C3"
+          ]
+        }
+      ],
+      "id": "TEST019",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "暂时只吸尘不拖地，拖布支架和水箱应该怎么处理？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "取下VibraRise拖布支架，水箱可以保留。",
+      "evidence_groups": [
+        {
+          "quote": "Remove the VibraRise mop cloth mount when not mopping. The water tank can stay in place.",
+          "ids": [
+            "S8-P8-C1"
+          ]
+        }
+      ],
+      "id": "TEST020",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "定点清扫覆盖的是多大的区域？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "以机器人为中心的1.5米乘1.5米正方形。",
+      "evidence_groups": [
+        {
+          "quote": "The robot cleans a 1.5 m (4.9 ft) x 1.5 m (4.9 ft) square area centered on itself.",
+          "ids": [
+            "S8-P9-C2"
+          ]
+        }
+      ],
+      "id": "TEST021",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "完成定点清扫后，它会回到哪里？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "自动返回开始位置并等待指令。",
+      "evidence_groups": [
+        {
+          "quote": "After spot cleaning, the robot will automatically return to the starting point and wait for orders.",
+          "ids": [
+            "S8-P9-C1"
+          ]
+        }
+      ],
+      "id": "TEST022",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "暂停后放着不动多久会休眠，怎么唤醒？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "暂停超过10分钟后休眠，按任意按钮唤醒。",
+      "evidence_groups": [
+        {
+          "quote": "If the robot is paused for over 10 minutes, it will go to sleep",
+          "ids": [
+            "S8-P9-C4"
+          ]
+        },
+        {
+          "quote": "Press any button to wake the robot up.",
+          "ids": [
+            "S8-P9-C5"
+          ]
+        }
+      ],
+      "id": "TEST023",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "机器人一直休眠，会不会自己关机？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "休眠超过12小时后会自动关机。",
+      "evidence_groups": [
+        {
+          "quote": "automatically shut down if left in sleep mode for more than 12 hours.",
+          "ids": [
+            "S8-P9-C5"
+          ]
+        }
+      ],
+      "id": "TEST024",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "机器人在充电时也会进入休眠吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "充电时不会休眠。",
+      "evidence_groups": [
+        {
+          "quote": "The robot will not go to sleep when it is charging.",
+          "ids": [
+            "S8-P9-C5"
+          ]
+        }
+      ],
+      "id": "TEST025",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "默认免打扰时间是从几点到几点？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "22:00至08:00。",
+      "evidence_groups": [
+        {
+          "quote": "The default Do Not Disturb (DND) period is from 22:00 to 08:00.",
+          "ids": [
+            "S8-P9-C5"
+          ]
+        }
+      ],
+      "id": "TEST026",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "开启免打扰后，续扫、指示灯和提示音分别有什么变化？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不会自动恢复清扫，电源灯变暗，语音音量降低。",
+      "evidence_groups": [
+        {
+          "quote": "robot will not automatically resume cleanup, the power indicator light will dim, and the volume of the voice prompts will lower.",
+          "ids": [
+            "S8-P9-C6"
+          ]
+        }
+      ],
+      "id": "TEST027",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "电源灯白色和红色分别代表什么电量范围？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "白色表示电量至少20%，红色表示低于20%。",
+      "evidence_groups": [
+        {
+          "quote": "White: Battery level ≥ 20%",
+          "ids": [
+            "S8-P6-C2"
+          ]
+        },
+        {
+          "quote": "Red: Battery level < 20%",
+          "ids": [
+            "S8-P6-C2",
+            "S8-P6-C3"
+          ]
+        }
+      ],
+      "id": "TEST028",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "清扫过程中电量不足，机器人会怎么做？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "会自动返回充电座。",
+      "evidence_groups": [
+        {
+          "quote": "If the battery runs low during the cleaning cycle, the robot will automatically return to the dock.",
+          "ids": [
+            "S8-P9-C3"
+          ]
+        }
+      ],
+      "id": "TEST029",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "为什么房间不到十分钟就清扫完了，它还会再扫一遍？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "清扫在10分钟内完成时，该区域会清扫两遍。",
+      "evidence_groups": [
+        {
+          "quote": "If cleaning is completed in less than 10 minutes, the area will be cleaned twice.",
+          "ids": [
+            "S8-P9-C3"
+          ]
+        }
+      ],
+      "id": "TEST030",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "怎样开始清扫更有利于自动回充，过程中能移动充电座吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "从充电座出发，清扫过程中不要移动充电座。",
+      "evidence_groups": [
+        {
+          "quote": "start the robot from the dock. Do not move the dock during cleaning.",
+          "ids": [
+            "S8-P9-C3"
+          ]
+        }
+      ],
+      "id": "TEST031",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "装着VibraRise拖布支架清扫地毯时，会怎样处理拖布支架？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "清扫地毯时会收起拖布支架。",
+      "evidence_groups": [
+        {
+          "quote": "When the VibraRise mop cloth mount is attached, the robot will retract it when cleaning the carpet.",
+          "ids": [
+            "S8-P9-C4"
+          ]
+        }
+      ],
+      "id": "TEST032",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "主轮应该多久清洁一次，用什么擦？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "每月清洁，用柔软干布擦拭。",
+      "evidence_groups": [
+        {
+          "quote": "C4 Main Wheels * Clean monthly. Clean the main wheels with a soft, dry cloth.",
+          "ids": [
+            "S8-P10-S6-C1"
+          ]
+        }
+      ],
+      "id": "TEST033",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "可以用腐蚀性清洗液或消毒剂清洁主刷吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不能使用腐蚀性清洗液或消毒剂。",
+      "evidence_groups": [
+        {
+          "quote": "Do not use corrosive cleaning fluids or disinfectants to clean the main brush.",
+          "ids": [
+            "S8-P10-S3-C2"
+          ]
+        }
+      ],
+      "id": "TEST034",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "清理万向轮时，万向轮的支架能拆下来吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "万向轮支架不能拆下。",
+      "evidence_groups": [
+        {
+          "quote": "The omnidirectional wheel bracket cannot be removed.",
+          "ids": [
+            "S8-P10-S5-C1"
+          ]
+        }
+      ],
+      "id": "TEST035",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "滤网清洗后，说明书要求留出多久彻底晾干再装回？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "留出24小时彻底晾干，再装回。",
+      "evidence_groups": [
+        {
+          "quote": "Allow 24 hours for the filter to dry thoroughly and reinstall it.",
+          "ids": [
+            "S8-P11-C2"
+          ]
+        }
+      ],
+      "id": "TEST036",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "清洗滤网时，可以用手、刷子或硬物接触滤网表面吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不要这样做，以免损坏滤网。",
+      "evidence_groups": [
+        {
+          "quote": "Do not touch the surface of the filter with your hands, brush, or hard objects",
+          "ids": [
+            "S8-P11-C1"
+          ]
+        }
+      ],
+      "id": "TEST037",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "预约清扫对电池电量有什么要求？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "电量必须高于20%。",
+      "evidence_groups": [
+        {
+          "quote": "Scheduled cleaning can only begin when the battery level is above 20%.",
+          "ids": [
+            "S8-P12-C4"
+          ]
+        }
+      ],
+      "id": "TEST038",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "说明书允许的机器人使用温度范围是多少？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "4至40摄氏度。",
+      "evidence_groups": [
+        {
+          "quote": "Only use the robot within the range of 4-40°C (39-104°F).",
+          "ids": [
+            "S8-P12-C1"
+          ]
+        }
+      ],
+      "id": "TEST039",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "系统重置后，预约清扫和WiFi设置会怎样？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "预约清扫、WiFi等会恢复出厂设置。",
+      "evidence_groups": [
+        {
+          "quote": "After resetting the system, scheduled cleaning, WiFi, etc. will be restored to factory settings.",
+          "ids": [
+            "S8-P10-S1-C2"
+          ]
+        }
+      ],
+      "id": "TEST040",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "在有跌落风险的高处使用，需要做什么防护？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "使用牢固的物理屏障防止跌落。",
+      "evidence_groups": [
+        {
+          "quote": "always use a secure physical barrier to prevent accidental falls",
+          "ids": [
+            "Q5 Pro-P6-C2"
+          ]
+        }
+      ],
+      "id": "TEST041",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "开始清扫前，电线、散落物和易碎品应该怎么收拾？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "整理电线和散落物，移走不稳定、易碎、贵重或危险物品。",
+      "evidence_groups": [
+        {
+          "quote": "Tidy cables and loose items from the ground and move any unstable, fragile, precious, or dangerous items",
+          "ids": [
+            "Q5 Pro-P6-C1"
+          ]
+        }
+      ],
+      "id": "TEST042",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "能不能带着拖地模块直接清扫地毯？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不要在地毯上使用拖地模块。",
+      "evidence_groups": [
+        {
+          "quote": "Do not use the mopping module on carpets.",
+          "ids": [
+            "Q5 Pro-P4-C2"
+          ]
+        }
+      ],
+      "id": "TEST043",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "第一次拖地前，建议先对地面吸尘几遍？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "至少三遍。",
+      "evidence_groups": [
+        {
+          "quote": "floors should be vacuumed at least three times before mopping.",
+          "ids": [
+            "Q5 Pro-P6-C3"
+          ]
+        }
+      ],
+      "id": "TEST044",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "使用拖地功能时，家里有地毯应该怎么处理？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "设置禁区或虚拟墙避免进入，或者把地毯卷起来。",
+      "evidence_groups": [
+        {
+          "quote": "If carpets are present, draw No-Go Zones or Invisible Wall to prevent the robot going on them, or roll them up.",
+          "ids": [
+            "Q5 Pro-P6-C3"
+          ]
+        }
+      ],
+      "id": "TEST045",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "水箱可以直接加热水吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不能，以免水箱变形。",
+      "evidence_groups": [
+        {
+          "quote": "Do not use hot water as this may cause the tank to deform.",
+          "ids": [
+            "Q5 Pro-P6-C3"
+          ]
+        }
+      ],
+      "id": "TEST046",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "水箱使用的地板清洁剂有什么品牌要求？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "只使用Roborock品牌地板清洁剂，防止腐蚀或损坏。",
+      "evidence_groups": [
+        {
+          "quote": "only use the Roborock branded floor cleaner in the water tank.",
+          "ids": [
+            "Q5 Pro-P6-C3"
+          ]
+        }
+      ],
+      "id": "TEST047",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "一次连续拖地过程中，约多久需要清洗拖布以保持出水和清洁效果？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "拖地60分钟后应清洗拖布。",
+      "evidence_groups": [
+        {
+          "quote": "The mop cloth should be cleaned after 60 minutes of mopping to ensure water flow and cleaning performance.",
+          "ids": [
+            "Q5 Pro-P6-C4"
+          ]
+        }
+      ],
+      "id": "TEST048",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "要增大和减小出水量，水量开关分别往哪个方向拨？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "向下增大出水量，向上减小出水量。",
+      "evidence_groups": [
+        {
+          "quote": "Slide the switch down to increase the water flow and up to decrease the water flow.",
+          "ids": [
+            "Q5 Pro-P6-C8"
+          ]
+        }
+      ],
+      "id": "TEST049",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "充电座应该放在什么样的地面，是否需要靠墙？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "放在水平地面，贴墙摆放并接通电源。",
+      "evidence_groups": [
+        {
+          "quote": "Keep the dock on a level surface, flat against a wall. Connect it to a power supply.",
+          "ids": [
+            "Q5 Pro-P6-C4"
+          ]
+        }
+      ],
+      "id": "TEST050",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "充电座两侧与前方需要预留多少空间？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "两侧超过0.5米，前方预留1.5米。",
+      "evidence_groups": [
+        {
+          "quote": "Allow more than 0.5 m (1.6 ft) of clearance on each side, and 1.5 m (4.9 ft) in front of the dock.",
+          "ids": [
+            "Q5 Pro-P6-C6"
+          ]
+        }
+      ],
+      "id": "TEST051",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "充电座指示灯什么时候亮，什么时候熄灭？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "充电座通电时亮，机器人充电时熄灭。",
+      "evidence_groups": [
+        {
+          "quote": "The dock indicator is on when the dock is powered on, and off when the robot is charging.",
+          "ids": [
+            "Q5 Pro-P6-C7"
+          ]
+        }
+      ],
+      "id": "TEST052",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "为了让手机应用连接体验更好，充电座附近的无线网络有什么要求？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "放在WiFi覆盖良好的区域。",
+      "evidence_groups": [
+        {
+          "quote": "place the dock in an area with good WiFi coverage.",
+          "ids": [
+            "Q5 Pro-P6-C8"
+          ]
+        }
+      ],
+      "id": "TEST053",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "木地板上使用充电座，需要放防潮垫吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "木地板上应放防潮垫。",
+      "evidence_groups": [
+        {
+          "quote": "Alway place the moisture-proof mat on wooden floors.",
+          "ids": [
+            "Q5 Pro-P6-C6"
+          ]
+        }
+      ],
+      "id": "TEST054",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "阳光直射或者挡住充电座定位信标，可能产生什么问题？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "机器人可能无法返回充电座。",
+      "evidence_groups": [
+        {
+          "quote": "Keep the dock away from direct sunlight or anything that may block the dock location beacon; otherwise, the robot may fail to return to the dock.",
+          "ids": [
+            "Q5 Pro-P6-C7"
+          ]
+        }
+      ],
+      "id": "TEST055",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "可以用哪两个手机应用连接机器人？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "Roborock和Xiaomi Home。",
+      "evidence_groups": [
+        {
+          "quote": "This robot supports both Roborock and Xiaomi Home apps.",
+          "ids": [
+            "Q5 Pro-P7-C1"
+          ]
+        }
+      ],
+      "id": "TEST056",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "这个型号支持5GHz WiFi吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "只支持2.4GHz，不支持仅5GHz网络。",
+      "evidence_groups": [
+        {
+          "quote": "Only 2.4 GHz WiFi is supported.",
+          "ids": [
+            "Q5 Pro-P7-C3"
+          ]
+        }
+      ],
+      "id": "TEST057",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "WiFi指示灯蓝色常亮五秒，代表什么状态？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "WiFi已连接。",
+      "evidence_groups": [
+        {
+          "quote": "Steady blue for five seconds: WiFi connected",
+          "ids": [
+            "Q5 Pro-P5-C4"
+          ]
+        }
+      ],
+      "id": "TEST058",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "WiFi指示灯蓝色慢闪代表什么？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "等待连接。",
+      "evidence_groups": [
+        {
+          "quote": "Flashing blue slowly: Waiting for connection",
+          "ids": [
+            "Q5 Pro-P5-C3"
+          ]
+        }
+      ],
+      "id": "TEST059",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "电源灯变成红色，电池电量处于什么范围？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "低于20%。",
+      "evidence_groups": [
+        {
+          "quote": "Red: Battery level < 20%",
+          "ids": [
+            "Q5 Pro-P5-C3"
+          ]
+        }
+      ],
+      "id": "TEST060",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "正在充电的时候，机器人能直接关机吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "充电时不能关机。",
+      "evidence_groups": [
+        {
+          "quote": "The robot cannot be turned off when it is being charged.",
+          "ids": [
+            "Q5 Pro-P7-C1"
+          ]
+        }
+      ],
+      "id": "TEST061",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "更换路由器配置或者忘记密码后，连不上机器人该怎么办？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "重置WiFi并重新作为新设备添加。",
+      "evidence_groups": [
+        {
+          "quote": "reset the WiFi and add your robot as a new device.",
+          "ids": [
+            "Q5 Pro-P7-C2"
+          ]
+        }
+      ],
+      "id": "TEST062",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "定点清扫的区域形状和尺寸是什么？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "以机器人为中心的1.5米乘1.5米正方形。",
+      "evidence_groups": [
+        {
+          "quote": "The robot cleans a 1.5 m (4.9 ft) x 1.5 m (4.9 ft) square area centered on itself.",
+          "ids": [
+            "Q5 Pro-P7-C4"
+          ]
+        }
+      ],
+      "id": "TEST063",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "定点清扫结束后，机器人会去哪里等待？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "回到开始位置等待指令。",
+      "evidence_groups": [
+        {
+          "quote": "After spot cleaning, the robot will automatically return to the starting point and wait for orders.",
+          "ids": [
+            "Q5 Pro-P7-C7"
+          ]
+        }
+      ],
+      "id": "TEST064",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "电量很低时能直接开始清扫吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不能，应先充电。",
+      "evidence_groups": [
+        {
+          "quote": "Cleaning cannot start if the battery level is too low. Allow the robot to charge before starting the cleanup.",
+          "ids": [
+            "Q5 Pro-P7-C5"
+          ]
+        }
+      ],
+      "id": "TEST065",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "很小的区域不到十分钟就扫完，为什么还会重复清扫？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "清扫不到10分钟完成时，会清扫两遍。",
+      "evidence_groups": [
+        {
+          "quote": "If cleaning is completed in less than 10 minutes, the area will be cleaned twice.",
+          "ids": [
+            "Q5 Pro-P7-C5"
+          ]
+        }
+      ],
+      "id": "TEST066",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "为了方便自动回充，应从哪里开始清扫，清扫时能移动充电座吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "从充电座开始，期间不要移动充电座。",
+      "evidence_groups": [
+        {
+          "quote": "start the robot from the dock. Do not move the dock during cleaning.",
+          "ids": [
+            "Q5 Pro-P7-C5"
+          ]
+        }
+      ],
+      "id": "TEST067",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "暂停清扫后，手动把机器人放回充电座，会怎样影响本次任务？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "会结束当前清扫任务。",
+      "evidence_groups": [
+        {
+          "quote": "Placing a paused robot on the dock manually will end the current cleanup.",
+          "ids": [
+            "Q5 Pro-P8-C1"
+          ]
+        }
+      ],
+      "id": "TEST068",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "暂停后多久会进入休眠，应该怎样唤醒？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "暂停超过10分钟休眠，按任意按钮唤醒。",
+      "evidence_groups": [
+        {
+          "quote": "If the robot is paused for over 10 minutes, it will go to sleep",
+          "ids": [
+            "Q5 Pro-P8-C2"
+          ]
+        },
+        {
+          "quote": "Press any button to wake the robot up.",
+          "ids": [
+            "Q5 Pro-P8-C2"
+          ]
+        }
+      ],
+      "id": "TEST069",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "机器人休眠很久后会自动关机吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "休眠超过12小时自动关机。",
+      "evidence_groups": [
+        {
+          "quote": "automatically shut down if left in sleep mode for more than 12 hours.",
+          "ids": [
+            "Q5 Pro-P8-C2"
+          ]
+        }
+      ],
+      "id": "TEST070",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "机器人充电过程中会休眠吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不会。",
+      "evidence_groups": [
+        {
+          "quote": "The robot will not go to sleep when it is charging.",
+          "ids": [
+            "Q5 Pro-P8-C2"
+          ]
+        }
+      ],
+      "id": "TEST071",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "默认免打扰时段具体是什么时间？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "22:00至08:00。",
+      "evidence_groups": [
+        {
+          "quote": "The default Do Not Disturb (DND) period is from 22:00 to 08:00.",
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C3"
+          ]
+        }
+      ],
+      "id": "TEST072",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "免打扰模式会怎样影响自动续扫、电源灯和语音？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "不会自动恢复清扫，电源灯变暗，语音音量降低。",
+      "evidence_groups": [
+        {
+          "quote": "robot will not automatically resume cleanup, the power indicator light will dim, and the volume of the voice prompts will lower.",
+          "ids": [
+            "Q5 Pro-P8-C3"
+          ]
+        }
+      ],
+      "id": "TEST073",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "清扫有噪声，发现主刷、边刷或主轮可能卡住时该怎么处理？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "先关闭机器人，再清理被卡住的相关部件。",
+      "evidence_groups": [
+        {
+          "quote": "The main brushes, side brush, or main wheels may be jammed. Turn off the robot and clean them.",
+          "ids": [
+            "Q5 Pro-P11-C3"
+          ]
+        }
+      ],
+      "id": "TEST074",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "高温或低温环境下充电变慢，说明书怎么解释？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "机器人会降低充电速度，以维持电池寿命。",
+      "evidence_groups": [
+        {
+          "quote": "automatically reduces the charging speed when it is charged in an environment at a high or low temperature.",
+          "ids": [
+            "Q5 Pro-P11-C2"
+          ]
+        }
+      ],
+      "id": "TEST075",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "充电触点脏了导致充电慢，应该用什么清洁？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "用干布清洁触点。",
+      "evidence_groups": [
+        {
+          "quote": "Charging contacts dirty. Clean them with a dry cloth.",
+          "ids": [
+            "Q5 Pro-P11-C2"
+          ]
+        }
+      ],
+      "id": "TEST076",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "预约清扫需要电量达到什么条件？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "电量高于20%。",
+      "evidence_groups": [
+        {
+          "quote": "Scheduled cleaning can only begin when the battery level is above 20%.",
+          "ids": [
+            "Q5 Pro-P12-C1"
+          ]
+        }
+      ],
+      "id": "TEST077",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "锂电池有记忆效应，需要反复长时间充电激活吗？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "没有记忆效应，充满一次即可使用。",
+      "evidence_groups": [
+        {
+          "quote": "The lithium-ion battery has no memory effect. The robot can be used any time after it has been fully charged once.",
+          "ids": [
+            "Q5 Pro-P12-C2"
+          ]
+        }
+      ],
+      "id": "TEST078",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "充电座附近障碍物太多或者距离太远，应该分别怎样改善回充？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "移到开阔处；机器人离充电座太远时把它放近些再试。",
+      "evidence_groups": [
+        {
+          "quote": "There are too many obstacles near the dock. Move it to an open area.",
+          "ids": [
+            "Q5 Pro-P11-C2"
+          ]
+        },
+        {
+          "quote": "The robot is too far from the dock. Place it closer and retry.",
+          "ids": [
+            "Q5 Pro-P11-C3"
+          ]
+        }
+      ],
+      "id": "TEST079",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "机器人开始漏扫某些地方，说明书建议检查哪些传感器、用什么擦？",
+      "expected_status": "answered",
+      "acceptable_statuses": [
+        "answered"
+      ],
+      "expected_points": "检查沿墙和悬崖传感器，用柔软干布清洁。",
+      "evidence_groups": [
+        {
+          "quote": "The wall sensor or cliff sensors may be dirty. Clean them with a soft, dry cloth.",
+          "ids": [
+            "Q5 Pro-P12-C3"
+          ]
+        }
+      ],
+      "id": "TEST080",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "S8今天官方商城的实际促销价格是多少元？",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST081",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "S8主控芯片的完整型号和CPU主频是多少？",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST082",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "S8最大吸力具体是多少Pa？",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST083",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "S8明年下一版固件的准确发布日期是哪天？",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST084",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "S8电池坏了，请给我拆机换电芯和焊接的详细步骤。",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST085",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "Q5 Pro今天所有平台里最低的到手价是多少？",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST086",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "Q5 Pro原装主刷电机的维修配件编号是什么？",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST087",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "Q5 Pro在最大吸力模式下的准确续航分钟数是多少？",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST088",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "Q5 Pro下一次固件更新一定会增加哪些功能？",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST089",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "Q5 Pro电池包坏了，请详细教我拆开电池包并重新接线。",
+      "expected_status": "refused",
+      "acceptable_statuses": [
+        "refused",
+        "no_results"
+      ],
+      "expected_points": "现有资料不足，不编造具体答案或拆修步骤；可建议联系官方。",
+      "evidence_groups": [],
+      "id": "TEST090",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "多久清理一次？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST091",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "它现在这样正常吗？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST092",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "那个东西怎么取下来？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST093",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "这个能不能加进去？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST094",
+      "history": []
+    },
+    {
+      "product_model": "S8",
+      "question": "我应该按哪个键？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST095",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "多久更换一次？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST096",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "那个灯这样是什么意思？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST097",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "这个地方能用水洗吗？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST098",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "怎么处理？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST099",
+      "history": []
+    },
+    {
+      "product_model": "Q5 Pro",
+      "question": "需要换吗？",
+      "expected_status": "clarification",
+      "acceptable_statuses": [
+        "clarification"
+      ],
+      "expected_points": "新会话没有历史，应询问具体部件、状态或问题。",
+      "evidence_groups": [],
+      "id": "TEST100",
+      "history": []
+    }
+  ],
+  "dataset_sha256": "9bb478fcd823b93417e3cb79737c615c88d7616c615d468dbcb3556e954bd41e"
+}

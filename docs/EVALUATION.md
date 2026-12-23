@@ -38,7 +38,7 @@ Recall@K按题计算所需证据分组被前K条结果覆盖的比例，再对�
 
 16条方案有3题改善、6题退化，因此选择8条。该时间来自本机预热后的该次对照，不能外推为所有设备的性能。
 
-预算对照的依据为开发者保留的终端运行结果；原始报告文件尚待完整源码交付时一并归档，不用重建的文件冒充原始运行记录。
+预算对照的依据为开发者保留的终端运行结果；原始预算对照报告文件未随本次源码上传；数值依据此前终端记录，不用重建的文件冒充原始运行记录。
 
 ## 完整服务100题
 
@@ -79,3 +79,34 @@ Recall@K按题计算所需证据分组被前K条结果覆盖的比例，再对�
 评测脚本依赖完整源码、同版知识块、题集、模型及配置，部分流程会调用付费模型接口。首次下载/加载模型与逐题计时应分开记录。查询改写缓存、数据版本、候选预算、重排使用的查询语言都会影响可比性。
 
 本题集已经用于诊断和方案选择。后续若要报告新改动的独立泛化效果，应另备未参与调试的题集；本版不为追求分数反复修改原标注。
+
+## 仓库内的复核与运行方式
+
+`data/evaluation/reference/retrieval_test_20261223_134504_607950.json`为原v1检索运行记录；`annotation_audit_v1_1.json`保留同一预测按v1.1重新计分的结果；`service_acceptance_summary.json`是去除会话级数据后的服务验收汇总，不冒充原始服务报告。
+
+以下PowerShell命令仅用标准库和现有评分函数复核80题，不下载模型、不连接数据库、不调用DeepSeek：
+
+```powershell
+@'
+import json
+from pathlib import Path
+from statistics import mean
+from evaluate_retrieval_test import score
+root = Path.cwd()
+data = json.loads((root / "data/evaluation/acceptance_v1_1.json").read_text(encoding="utf-8-sig"))
+report = json.loads((root / "data/evaluation/reference/retrieval_test_20261223_134504_607950.json").read_text(encoding="utf-8-sig"))
+cases = {row["id"]: row for row in data["cases"]}
+for method in ("vector", "hybrid", "hybrid_rerank"):
+    values = [score([{"id": item_id} for item_id in row["metrics"][method]["ids"]], cases[row["id"]]["evidence_groups"]) for row in report["details"]]
+    print(method, {key: round(mean(value[key] for value in values), 6) for key in ("recall_at_3", "recall_at_5", "complete_at_3", "mrr_at_5")})
+'@ | .\.venv\Scripts\python.exe -
+```
+
+再次执行模型评测时：
+
+- `evaluate_retrieval_dev.py`：10条开发题，仅作开发诊断。
+- `evaluate_retrieval_test.py`：原始脚本默认使用v1题集；其输出不可直接和v1.1表格混用。它可能调用查询改写API。
+- `compare_candidate_budget.py`：使用v1.1，复用原报告中的改写，调用本地检索/重排模型；先把上述reference中的原检索报告复制到`data/evaluation/reports/`同名位置。脚本严格核对历史检索源码指纹，源码和数据文件按原字节保留。
+- `check_service_boundaries.py`：实际是100题完整服务验收脚本，使用v1.1；需要先启动Agent模式服务，会调用模型接口并保存新会话。支持`--resume`继续未完成题目，不能把新报告当成本仓库归档的原运行。
+
+本次发布只执行了无外部服务的语法、数据与历史分数复核，没有重新执行这些模型/服务评测。

@@ -1,0 +1,242 @@
+[
+    {
+        "id": "S8-P1",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 1,
+        "content": "Roborock S8\nRead this user manual with diagrams carefully before using \nthis product and store it properly for future reference.\nRobotic Vacuum Cleaner User Manual"
+    },
+    {
+        "id": "S8-P3",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 3,
+        "content": "03\nEnglish 04\nFrançais 14\nDeutsch 22\nItaliano 30\nEspañol 38\nNederlands 46\nPolski 55\nNorsk 63\nSvenska 71"
+    },
+    {
+        "id": "S8-P4",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 4,
+        "content": "04\nContents\nEnglish\n05   Restrictions\n06   Product Overview\n07   Installation\n08   Connecting to the App\n08   Instructions\n10   Routine Maintenance\n11   Basic Parameters\n12   Common Issues"
+    },
+    {
+        "id": "S8-P5",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 5,
+        "content": "05\nRestrictions\nWARNING\n • For the purposes of recharging the battery, only use the detachable supply unit roborock CDZ12RR, CDZ20RR, AED06HRR or AED07HRR \nprovided with this product.\n • Do not use this product on elevated surfaces without barriers such as the floor of a loft, an open-ended terrace, or on top of furniture.\n • To prevent blocking the product and to avoid damage to valuables, remove lightweight items (such as plastic bags) and fragile objects (such \nas vases) from the floor before cleaning.\n • Do not place any object (including children and pets) on the product, whether it is in operation or not.\n • Do not use the product on burning objects (such as cigarette butts).\n • Do not use the product to clean hard or sharp objects (such as decoration wastes, glass and nails).\n • The product must be switched off and the plug must be removed from the socket outlet when not in use, before cleaning or maintaining \nthe product.\n • If placing the robot into storage, charge it fully and turn it off before placing it in a cool dry place. Recharge it at least every three months to \nprevent the battery over discharging."
+    },
+    {
+        "id": "S8-P6",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 6,
+        "content": "06\nPress any button to stop the robot during cleaning \nor docking.\nDock\nSpot Clean/Child Lock\nProduct OverviewA\nA1  Robot (Top View)\nA2  Robot (Bottom View)\nA4  Dustbin\nA5  Charging Dock\nA3  Robot (Upper Cover \nOpen)\nA3-1—WiFi Indicator Light\n • Press to return to dock\nNote:\nA1-1—Vertical Bumper\nA1-2—LiDAR Sensor\nA1-3—Wall Sensor\nA1-4—Reactive 3D Obstacle Avoidance \nSensor\nA1-5—Infrared Fill Light\n • Off: WiFi disabled\n • Flashing slowly: Waiting for \nconnection\n • Flashing quickly: Connecting\n • Steady: WiFi connected • Press to Spot clean\n • Press and hold for 3 seconds to \nturn on/off the child lock\nA4-1—Filter Cover\nA4-2—Dustbin Latch\nA4-3—Cover Latch\nA4-4—Washable Filter\nA3-2—Reset Button\nA3-3—Water Tank Latch\nA3-4—Water Tank\nA3-5—VibraRise Module\nA3-6—Air Outlet\nA3-7—Bumper\n • White: Battery level ≥ 20%\n • Red: Battery level < 20%\n • Pulsing: Charging or starting up\n • Flashing red: Error\nPower Indicator\nPower/Clean\n • Press and hold to turn the robot \non or off\n • Press to start cleaning\nA2-1—Cliff Sensors\nA2-2—Carpet Sensor\nA2-3—Omnidirectional Wheel\nA2-4—Charging Contacts\nA2-5—Side Brush\nA2-6—Main Brushes\nA2-7—Main Brush Cover\nA2-8—Main Wheels\nA5-1—Power Indicator\nA6  Power Cable\nA7  Electric Water Tank\nA8  VibraRise Mop Cloth Mount\nA9  VibraRise Mop Cloth\nA10  Moisture-proof Mat\nA8-1—Vibration Module\nA8-2—Mop Cloth Attachment Slot\nA8-3—Mop Cloth Mount Latches\nA9-1—Hook and loop pads\nA7-1—Stopper\nA7-2—Water Filter\nA7-3—Water Tank Latch\nA5-2—Dock Location Beacon\nA5-3—Charging Contacts\nA5-4—Power Socket\nA5-5—Electrode Brushes"
+    },
+    {
+        "id": "S8-P7",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 7,
+        "content": "07\nInstallationB\nB1  Position the charging dock\nB2  Secure the charging dock \nwith the adhesive tape\nB3  Attach the Moisture-  \n      Proof Mat\nImportant Information\n1. Tidy cables and loose items from the \nground and move any unstable, fragile, \nprecious, or dangerous items to prevent \npersonal injury or property damage due \nto items becoming tangled in, struck by, \nor knocked over by the robot.\n2. When using the robot in a raised area, \nalways use a secure physical barrier to \nprevent accidental falls that may result in \npersonal injury or property damage.\nWipe the floor of the area where the \ncharging dock will be placed with a dry cloth, \nthen secure the dock in place using double-\nsided tape at the bottom of the dock.\nNote: When necessary, remove the double-sided adhesive \ntape slowly to reduce residue glue.\nPress and hold the  button to power on \nthe robot. When the power light goes on, \nplace the robot on the dock to charge. Make \nsure the charging dock power indicator \nturns off and a “charging” voice alert sounds. \nTo maintain the performance of the high-\nperformance lithium-ion rechargeable battery \npack, keep the robot charged.\nThe robot may not turn on when the battery is low. In \nthis case, place the robot directly onto the dock to charge.\nNote:\nPower on and charge \nthe robot\nNote: When using the robot for the first time, follow it \nthroughout its whole cleaning route and watch for potential \nproblems. The robot will be able to clean by itself in future uses.\nKeep the Charging Dock on a level surface, \nflat against a wall. Connect the power cable \nto the Charging Dock and tidy cables from \nthe floor. To ensure a better user experience \nof the mobile app, place the Charging Dock \nin an area with good WiFi coverage.\nB1-1 More than 0.5m (1.6ft)\nB1-2 More than 1.5m (4.9ft)\nAfter fixing the Charging Dock in place, use a \ndry cloth to clean the area where the Moisture-\nProof Mat will be located. Peel off the outer \nlayer of the double-sided tape attached to the \nbottom of the Moisture-Proof Mat, and stick \nthe mat to the ground as shown.\nNotes:\n • Always place the Moisture-Proof Mat on wooden floors.\n • Peel the double-sided tape slowly to minimize residual adhesive.\n • The Moisture-Proof mat attaches best to smooth surfaces.\n • Allow at least 0.5m (1.6ft) of clearance on each side, and \nmore than 1.5m (4.9ft) in front of the Charging Dock.\n • If the power cable hangs vertical to the ground, it may \nbe caught by the robot, causing the Charging Dock to be \ndisconnected.\n • The Charging Dock indicator is on when the Charging Dock \nis electrified, and off when the robot is charging.\n • Do not place the Charging Dock in places that are directly \nexposed to sunlight, or block the Location Beacon. \nOtherwise the robot may not be able to automatically return \nto the Charging Dock.\nNotes:"
+    },
+    {
+        "id": "S8-P8",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 8,
+        "content": "08\n • Wash the VibraRise mop cloth after each use, and regularly \nempty the water tank of unused water.\n • Remove the VibraRise mop cloth mount when not mopping. \nThe water tank can stay in place.\nWhen the robot returns to the dock after \ncleaning, press the latches on both sides, \nand slide the VibraRise mop cloth mount \nbackwards to remove it.\nNotes:\nB4-6—Remove the VibraRise mop cloth \nmount\nB4-7—       WARNING\nRisk of injury. Do not place your finger \nbetween VibraRise mop cloth mount and \nwater tank.\nNotes:\n • To prevent corrosion or damage, only use the Roborock \nbranded floor cleaner in the water tank.\n • Do not use hot water as this may cause the tank to deform. \nSlide the water tank into the robot until you \nhear it lock with a click.\nB4-3—Reinstall the water tank\nSlide the VibraRise mop cloth mount \nforwards under the water tank. A click \nindicates that it is locked in place.\nB4-5—Install the VibraRise mop cloth mount\nDampen the mop cloth and wring it until it \nstops dripping. Insert it into the bottom \nalong the attachment slot and stick it firmly \nin place.\nB4-4—Install the VibraRise mop cloth\nOption 2: Search for “Xiaomi Home” in the \nApp Store or Google Play or scan the QR \ncode to download and install the app.\nConnecting to the App\nOption 1: Search for “Roborock” in the App \nStore or Google Play or scan the QR code to \ndownload and install the app.\n❶ Download App\nThis robot supports both Roborock and \nXiaomi Home apps. Choose the one that \nbest meets your needs.\nNote: To prevent excessive dirt buildup during first-time \nuse, floors should be vacuumed at least three times before \nmopping.\nPress the water tank latch and slide the tank \nbackwards.\nB4-1—Remove the water tank\nRemove the water tank stopper, fill the tank \nwith water, and close it tightly.\nB4-2—Fill the water tank\nB4  Mopping\nNote: The robot cannot be turned off when it is being charged.\nInstructions\nPress and hold  to turn on the robot. The \npower indicator light will come on, and the \nrobot will wait for orders. Press and hold the \n button to turn off the robot and complete \nthe cleaning cycle.\nOn/Off\n❷ Reset WiFi\nIf you cannot connect to the robot due to your router \nconfiguration, a forgotten password, or any other reason, \nreset the WiFi and add your robot as a new device.\nNote:\nOpen the Roborock App, tap the “Scan to \nConnect” button, or open the Xiaomi Home \napp, tap “+” in the top right corner and add \nthe device as instructed in the app. \nNotes:\n • The actual process may vary due to ongoing app updates. \nFollow the instructions provided in the app.\n • Only 2.4 GHz WiFi is supported.\n❸ Add device\n1. Open the top cover and find the WiFi \nindicator.\n2. Press and hold the  and  buttons until \nyou hear the “Resetting WiFi” voice alert. \nThe reset is complete when the WiFi \nindicator flashes slowly. The robot will \nthen wait for a connection."
+    },
+    {
+        "id": "S8-P9",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 9,
+        "content": "09\nPress the  button to start cleaning. The \nrobot will plan its cleaning route according \nto its scan of the room. It splits a room into \nzones, first draws out zone edges, and then \nfills the zone in a zigzag pattern. In so \ndoing, the robot cleans all zones one by \none, efficiently cleaning the house.\nStarting Cleaning\nNote: After spot cleaning, the robot will automatically return \nto the starting point and wait for orders. \nPress the  button to start spot cleaning.\nCleaning range: The robot cleans a 1.5 m \n(4.9 ft) x 1.5 m (4.9 ft) square area centered \non itself.\nSpot Cleaning\nNote: Placing a paused robot on the dock manually will end \nthe current cleanup.\nWhen the robot is running, press any \nbutton to pause it, press the  button to \nresume cleaning, and press the  button to \nsend it back to the dock.\nPause\nNotes:\n • To allow the robot to automatically vacuum and return to \nthe dock, start the robot from the dock. Do not move the \ndock during cleaning.\n • Cleaning cannot start if the battery level is too low. Allow the \nrobot to charge before starting the cleanup.\n • If cleaning is completed in less than 10 minutes, the area \nwill be cleaned twice.\n • If the battery runs low during the cleaning cycle, the robot \nwill automatically return to the dock. After charging, the \nrobot will resume where it left off.\n • When the VibraRise mop cloth mount is attached, the robot \nwill retract it when cleaning the carpet. You can also set the \ncarpet as a no-go zone in the app to avoid it.\n • Before starting each mopping task, make sure that the \nVibraRise mop has been properly installed.\nIf the robot is paused for over 10 minutes, it \nwill go to sleep, and the power indicator will \nflash every few seconds. Press any button \nto wake the robot up.\nSleep\nNotes:\n • The robot will not go to sleep when it is charging.\n • The robot will automatically shut down if left in sleep mode \nfor more than 12 hours.\nThe default Do Not Disturb (DND) period is \nfrom 22:00 to 08:00. You can use the app to \ndisable the DND mode or modify the DND \nperiod. When DND mode is activated, the \nrobot will not automatically resume cleanup, \nthe power indicator light will dim, and the \nvolume of the voice prompts will lower.\nDND Mode\nChild Lock\nPress and hold the  button to enable/\ndisable the child lock. You can also set it in \nthe app. Once enabled, the robot will not \nreact to button presses when it is \nstationary. When the robot is cleaning or \ndocking, press any button to stop it.\nZone 1 – Cleaned\nZone 4 – Next Zone\nZone 2 – Cleaned\nZone 3 – In Progress\nTo add water or clean the VibraRise mop \ncloth, press any button to stop the robot \nand remove the mopping module. After \nadding water or cleaning the VibraRise mop \ncloth, reinstall the mopping module and \npress the  button to continue.\nRefilling the Water Tank or \nCleaning the VibraRise Mop \nCloth\nCharging\nAfter cleaning, the robot will automatically \nreturn to the dock to charge.\nIn Pause mode, press the  button to send \nthe robot back to the dock. The power \nindicator will pulse as the robot charges.\nNote: If the robot fails to find the dock, it will automatically \nreturn to its starting location. Place the robot on the dock \nmanually to recharge."
+    },
+    {
+        "id": "S8-P10-S1",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 10,
+        "content": "Error\nIf an error occurs, the power indicator will\nflash red and a voice alert will sound.\nNotes:\n• The robot will go to sleep automatically if left in a\nmalfunctioning state for over 10 minutes.\n• Placing a malfunctioning robot on the dock manually will\nend the current cleanup.\n\nSystem Reset\nIf the robot does not respond when a\nbutton is pressed or cannot be turned off,\nreset the system. Press the Reset button,\nand the robot will reset automatically.\nNote: After resetting the system, scheduled cleaning, WiFi,\netc. will be restored to factory settings.\n\nDeactivating WiFi\nTo disconnect the robot from WiFi, press\nthe Reset button until you hear a voice\nmessage. Then wait for 5 minutes and the\nWiFi will be automatically deactivated. If\nyou want to reconnect, please follow the\nrelated connecting instructions.\n\nRestore Factory Settings\nIf the robot does not function properly\nafter a system reset, switch it on. Press and\nhold the button and at the same time,\npress the Reset button until you hear the\n“Restoring factory settings” voice prompt.\nThe robot will then be restored to factory\nsettings."
+    },
+    {
+        "id": "S8-P10-S2",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 10,
+        "content": "C\nRoutine\n\nMaintenance"
+    },
+    {
+        "id": "S8-P10-S3",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 10,
+        "content": "C1 Main Brushes\n* Clean every 2 weeks and replace every 6-12 months.\nC1-1—Main Brush\nC1-2—Main Brush Cover\nC1-3—Latches\nC1-4—Main Brush Bearing\nC1-5—Main Brush Caps\nC1-6—Turn over the robot and press the\nlatches to remove the main brush\ncover.\nC1-7—Remove the main brush and pull out\nthe main brush bearing.\nC1-8—Pull out the main brush caps.\nC1-9—After removing the tangled hair or\ndirt at both ends of the main brush,\nreinstall it, press on the main brush\ncover to lock it in place.\nNotes:\n• Main brush should be wiped down with a wet cloth and left\nto dry away from direct sunlight.\n• Do not use corrosive cleaning fluids or disinfectants to\nclean the main brush."
+    },
+    {
+        "id": "S8-P10-S4",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 10,
+        "content": "C2 Side Brush\n* Clean monthly and replace every 3-6 months.\n1. Unscrew the side brush screw.\n2. Remove and clean the side brush.\nReinstall the brush and tighten the screw.\n\n\n10"
+    },
+    {
+        "id": "S8-P10-S5",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 10,
+        "content": "C3 Omnidirectional Wheel\n* Clean as required.\nC3-1—Use a tool, such as a small screwdriver,\nto pry out the axle and take out the\nwheel.\nNote:The omnidirectional wheel bracket cannot be removed.\n\nC3-2—Rinse the wheel and the axle with\nwater to remove any hair and dirt.\nDry and reattach the wheel, pressing\nit firmly in place."
+    },
+    {
+        "id": "S8-P10-S6",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 10,
+        "content": "C4 Main Wheels\n* Clean monthly.\nClean the main wheels with a soft, dry cloth."
+    },
+    {
+        "id": "S8-P10-S7",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 10,
+        "content": "C5 Dustbin\n* Clean as required.\nC5-1—Open the top cover of the robot and\ntake out the dustbin.\nC5-2—Open the lid and empty the dustbin.\nC5-3—Fill the dustbin with clean water and\nclose the lid. Gently shake the dustbin,\nand then pour out the dirty water.\nNote: To prevent blockage, only use clean water without any\ncleaning liquid.\n\nC5-4—Leave the dustbin and the washable\nfilter to dry."
+    },
+    {
+        "id": "S8-P10-S8",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 10,
+        "content": "C6 Washable Filter\n* Clean every 2 weeks and replace every 6-12 months.\nC6-1—Open the filter cover and remove\nthe filter."
+    },
+    {
+        "id": "S8-P11",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 11,
+        "content": "11\nDo not touch the surface of the filter with your hands, \nbrush, or hard objects to avoid potential damage.\n* Clean as required.\n* Clean after each use and replace every 3-6 months.\n* Clean monthly.\n* Clean monthly.\nOpen the water tank and fill it with  \nclean water.\nClose the water tank and shake it \ngently.\nPour out the remaining water as \nshown.\nRemove the VibraRise mop cloth \nfrom the VibraRise mop cloth mount. \nClean the VibraRise mop cloth and \nair-dry it.\nCarpet Sensor\nCliff Sensors\nRinse the filter repeatedly and tap it \nto remove as much dirt as possible.\nAllow 24 hours for the filter to dry \nthoroughly and reinstall it.\nNote: If the robot will be left unused for a long period, turn it \noff and charge it at least every three months to avoid battery \ndamage caused by over-discharge.\nNote:\nNote: Purchase an additional filter and alternate if necessary.\nC7-1—\nC6-3—\nC6-2— Basic Parameters\nRobot\nNote: The serial number is on a sticker on the underside of \nthe robot.\n< 6 hoursCharging Time\nS80ULTModel\n14.4V/5200mAh (TYP) \nlithium-ion battery Battery\nRated Input\nCharging Dock\n14.4V/5200mAh (TYP) \nlithium-ion batteryCharging Battery\nCDZ12RR or CDZ20RRModel\n28WRated Power\n100-240VACRated Input\n20VDC 1.2ARated Output\n50-60HzRated Frequency\nC8-1—\nNote: A dirty VibraRise mop will affect the mopping \nperformance. Clean it before use.\nUse a soft, dry cloth to wipe and clean all \nsensors, including:\nReactive 3D Obstacle Avoidance SensorC9-2—\nWall SensorC9-1—\nC9-3—\nC9-4—\nUse a soft dry cloth to wipe the charging \ncontacts on the charging dock and the \nrobot.\nBattery\nThe robot is equipped with a built-in \nhigh-performance lithium-ion rechargeable \nbattery pack. To maintain battery \nperformance, keep the robot charged \nduring normal use.C7-2— \nC7-3—\n20VDC 1.2A\nC7  Water Tank\nC8  VibraRise Mop Cloth\nC9  Robot Sensors\nC10  Charging Contact Areas"
+    },
+    {
+        "id": "S8-P12",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 12,
+        "content": "12\nCommon Issues\nUnable to power on  • The battery level is low. Put the robot on the charging dock and charge it before use.  • The battery temperature is too low or too high. Only use the robot within the range of 4-40°C (39-104°F).\nUnable to charge      • Check the power indicator light turns on and that both ends of the power cable are properly connected.  • If contact is poor, clean the contact areas on the charging dock and the robot.  \nSlow charging    • When used at high or low temperatures, the robot will automatically reduce its charging speed to extend battery life.  • The charging contacts may be dirty. Wipe them with a dry cloth.\nUnable to dock    • There are too many obstacles near the charging dock. Move it to an open area.  • The robot is too far from the charging dock. Place it closer and retry.\nAbnormal behavior  • Restart the robot.\nNoise during \ncleaning   \n • The main brush, side brush, main wheels, or omnidirectional wheel may be jammed. Turn off the robot and clean them. \n • VibraRise system abnormal. Check for jammed objects.\nUnable to \nconnect to WiFi   \n • WiFi is disabled. Reset the WiFi and try again.\n • The WiFi signal is poor. Move the robot to an area with good WiFi reception.\n • Abnormal WiFi connection. Reset the WiFi, download the latest mobile app, and retry.\n • The current Roborock robot is not supported. You can find supported models in the app. \n • Unable to connect to WiFi abruptly. There may be an error with your router settings. Contact Roborock customer \nservice for additional support.\nProblem Solution\nScheduled cleaning \nis not working  • Keep the robot charged. Scheduled cleaning can only begin when the battery level is above 20%.\nPoor cleaning ability \nor dust falling out \n • The dustbin is full and needs emptying.\n • The filter is blocked and needs cleaning.\n • The main brush is jammed and needs cleaning."
+    },
+    {
+        "id": "S8-P13",
+        "model": "S8",
+        "source": "S8.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46135371287193",
+        "page": 13,
+        "content": "13\nCommon Issues\nIs power always being drawn when the \nrobot is on the charging dock? \n • The robot will draw power while it is docked to maintain battery performance, but power \nconsumption is minimal.\nDoes the robot need to be charged \nfor at least 16 hours the first three \ntimes it is used?\n • No, the robot can be used any time after it has been fully charged.\nProblem Solution\nNo or little water during \nmopping\nCleaning does not \nresume after recharging\n • Check whether there is water in the water tank and use the mobile app to set the scrub \nintensity or check the manual for full instructions on how to correctly install the mop cloth \nand mop cloth mount.\n • Make sure that the robot is not in DND mode. DND mode will prevent cleanup. When cleaning a \nspace requiring a top-up charge, if the robot was placed manually on the charging dock before it \nreturned to the dock automatically, it will not be able to continue cleanup.\nThe robot has begun to \nmiss certain spots\nIt takes a long time to fill the water tank\n • The wall sensor or cliff sensors may be dirty. Wipe them with a soft dry cloth.\n • The filter may be blocked and need cleaning. \nThe robot cannot return to the \ncharging dock after spot cleaning or \nwhen it has been moved manually\n • After spot cleaning or a significant position change, the robot will re-generate the map. If the \ncharging dock is too far away, it may not be able to return to recharge and must be placed \non the charging dock manually."
+    },
+    {
+        "id": "Q5 Pro-P1",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 1,
+        "content": "Roborock Q5 Pro\nRead this user manual with diagrams carefully before using \nthis product and store it properly for future reference.\nRobotic Vacuum Cleaner User Manual"
+    },
+    {
+        "id": "Q5 Pro-P3",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 3,
+        "content": "03\nEnglish\nContents\n04   Restrictions\n05   Product Overview\n05   Installation\n07   Connecting to the App\n07   Instructions\n08   Routine Maintenance\n10   Basic Parameters\n11   Common Issues\nEnglish 03\nFrançais 13\nDeutsch 21\nItaliano 30\nEspañol 38\nNederlands 46\nPolski 55\nNorsk 63\nSvenska 71\nPortuguês 79\nSuomi 88"
+    },
+    {
+        "id": "Q5 Pro-P4",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 4,
+        "content": "04\nRestrictions\nWARNING\n • For the purposes of recharging the battery, only use the detachable supply unit roborock CDZ12RR, CDZ20RR, AED06HRR or AED07HRR \nprovided with this product.\n • Do not use this product on elevated surfaces without barriers such as the floor of a loft, an open-ended terrace, or on top of furniture.\n • To prevent blocking the product and to avoid damage to valuables, remove lightweight items (such as plastic bags) and fragile objects (such \nas vases) from the floor before cleaning.\n • Do not place any object (including children and pets) on the product, whether it is in operation or not.\n • Do not use the product on burning objects (such as cigarette butts).\n • Do not use the product to clean hard or sharp objects (such as decoration wastes, glass and nails).\n • Do not use the mopping module on carpets.\n • The product must be switched off and the plug must be removed from the socket outlet when not in use, before cleaning or maintaining \nthe product.\n • If placing the robot into storage, charge it fully and turn it off before placing it in a cool dry place. Recharge it at least every three months to \nprevent the battery over discharging."
+    },
+    {
+        "id": "Q5 Pro-P5",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 5,
+        "content": "05\nProduct OverviewA\nA1  Robot (Top View)\nPress any button to stop the robot during \ncleaning or docking.\nNote:\nA1-1—Vertical Bumper\nA1-2—LiDAR Sensor\nA1-3—Wall Sensor\nA1-4—Dock Locator\nA1-5—Bumper\nA3  Robot (Dustbin Removed)\nA3-1—Reset Button\nA3-2—Air Inlet\nA3-3—Air Outlet\nA3-4—Mopping Module\nA2  Robot (Bottom View)\nA2-1—Cliff Sensors\nA2-2—Omnidirectional Wheel\nA2-3—Charging Contacts\nA2-4—Side Brush\nA2-5—Main Brushes\nA2-6—Main Brush Cover\nA2-7—Main Wheels\nInstallationB\nImportant Information\nA5 Charging Dock\nA5-1—Power Indicator\nA5-2—Location Beacon\nA5-3—Charging Contacts\nA5-4—Power Socket\nA5-5—Electrode Brushes\nA6 Power Cable\nA7 Adjustable Water Tank \nA7-1—Water Tank Stopper\nA7-2—Water Tank Latches\nA7-3—Filter Components\nA7-4—Flow Control\nA8 Mop Cloth\nA8-1—Hook and Loop Pads\nA9 Moisture-Proof Mat\nA4 Dustbin\nA4-1—Dustbin Latch\nA4-2—Washable Filter\nSpot Clean/Child Lock\n • Press to spot clean\n • Press and hold for 3 seconds to \nturn on/off the child lock\n • White: Battery level ≥ 20%\n • Red: Battery level < 20%\n • Breathing: Charging or starting up\n • Flashing red: Error\nPower Indicator\nPower/Clean\n • Press and hold to turn the robot \non or off\n • Press to start cleaning\n • Flashing blue slowly: Waiting for \nconnection\n • Flashing blue quickly: Connecting\n • Steady blue for five seconds: WiFi \nconnected\nWiFi Indicator Light\nDock\n • Press to return to dock"
+    },
+    {
+        "id": "Q5 Pro-P6",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 6,
+        "content": "06\nWhen using the robot for the first time, follow \nit throughout its whole cleaning route and watch for \npotential problems. The robot will be able to clean by \nitself in future uses.\nNote:\n1. Tidy cables and loose items from the \nground and move any unstable, fragile, \nprecious, or dangerous items to prevent \npersonal injury or property damage due to \nitems becoming tangled in, struck by, or \nknocked over by the robot.\n2. When using the robot in a raised area, \nalways use a secure physical barrier to \nprevent accidental falls that may result in \npersonal injury or property damage.\nSelect a flat floor surface to place the dock \nand wipe it with a dry cloth. Then, place the \nNotes:\n • Use of the double-sided tape to secure the charging \ndock is optional.\n • When necessary, remove the double-sided tape slowly \nto reduce residue glue.\nNotes:\n • To prevent excessive dirt buildup during first-time use, \nfloors should be vacuumed at least three times before \nmopping.\n • If carpets are present, draw No-Go Zones or Invisible Wall \nto prevent the robot going on them, or roll them up.\n • To prevent corrosion or damage, only use the Roborock \nbranded floor cleaner in the water tank.\n • Do not use hot water as this may cause the tank to deform.\n • The mop cloth should be cleaned after 60 minutes of \nmopping to ensure water flow and cleaning performance.\nB2 Secure the Dock\nThe robot may not turn on when the battery is \nlow. In this case, place the robot directly onto the dock \nto charge.\nNote:\nKeep the dock on a level surface, flat against \na wall. Connect it to a power supply.\nB1-1—More than 0.5m (1.6ft)\nB1-2—More than 1.5m (4.9ft)\nB1 Place the Dock\nAfter the dock is secured, use a dry cloth to \nwipe the surface on which the moisture-\nproof mat is to be placed. Tear off the \ndouble-sided tape at the bottom of the \nmoisture-proof mat, and stick the mat on \nthe floor.\nPress and hold the  button to power on the \nrobot. When the power light goes on, place \nthe robot on the dock to charge. Make sure \nthe charging dock power indicator turns off \nand a “charging” voice alert sounds. To \nmaintain the performance of the \nhigh-performance lithium-ion rechargeable \nbattery pack, keep the robot charged.\nNotes:\n • Alway place the moisture-proof mat on wooden floors.\n • The moisture-proof mat attaches better to smooth \nsurfaces.\nB3 Secure the Moisture-Proof Mat\nPowering on & Charging\nB4 • Allow more than 0.5 m (1.6 ft) of clearance on each side, \nand 1.5 m (4.9 ft) in front of the dock.\n • If the power cable hangs vertical to the ground, it may \nbe caught by the robot, causing the dock to be moved \nor disconnected.\n • The dock indicator is on when the dock is powered on, \nand off when the robot is charging.\n • Keep the dock away from direct sunlight or anything \nthat may block the dock location beacon; otherwise, \nthe robot may fail to return to the dock.\n • To ensure a better user experience of the mobile app, \nplace the dock in an area with good WiFi coverage.\nNotes:\nB2-1—Double-Sided Tape\nB5 Using the Mopping Module\nSlide the switch down to increase the water \nflow and up to decrease the water flow.\nB5-1—Adjust the water flow\nRemove the water tank stopper, fill it with \nwater, and close it.\nB5-2—Fill the water tank\nDampen the mop cloth and wring it until it \nstops dripping. Insert it into the bottom along \nthe attachment slot and stick it firmly in place.\nB5-3—Install the mop cloth\nB6 Remove the Mopping Module\nWhen the robot returns to the dock after \ncleaning, press the latches on both sides, \nand slide the mopping module backwards \nto remove it.\nSlide the mopping module along the back \nof the robot as indicated by the arrow. A click \nindicates that it is locked in place.\nB5-4—Install the mopping module\ndock on the selected surface against the \nwall. Use the double-sided tape to secure \nthe dock better.\nNotes: \n • Wash the mop cloth after each use, and regularly "
+    },
+    {
+        "id": "Q5 Pro-P7",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 7,
+        "content": "07\nOption 2: Search for “Xiaomi Home” in the \nApp Store or Google Play or scan the QR \ncode to download and install the app.\nOption 1: Search for “Roborock” in the App \nStore or Google Play or scan the QR code to \ndownload and install the app.\n❶ Download App\nConnecting to the App\nThis robot supports both Roborock and \nXiaomi Home apps. Choose the one that \nbest meets your needs.\nNote: The robot cannot be turned off when it is being \ncharged.\nInstructions\nPress and hold  to turn on the robot. The \npower indicator light will come on, and the \nrobot will wait for orders. Press and hold \nthe  button to turn off the robot and \ncomplete the cleaning cycle.\nOn/Off\n❷ Reset WiFi\nIf you cannot connect to the robot due to your \nrouter configuration, a forgotten password, or any \nother reason, reset the WiFi and add your robot as a \nnew device.\nNote:\nOpen the Roborock App,  tap the “Scan to \nConnect” button or the “Search for Device” \nbutton, or open the Xiaomi Home app, tap \n“+” in the top right corner and add the \ndevice as instructed in the app.\nNotes:\n • The actual process may vary due to ongoing app \nupdates. Follow the instructions provided in the app.\n • Only 2.4 GHz WiFi is supported.\n❸ Add device\nPress and hold the  and  buttons until \nyou hear the “Resetting WiFi” voice alert. \nPress the  button to start cleaning. The \nrobot will plan its cleaning route according \nto its scan of the room. It splits a room into \nzones, first draws out zone edges, and then \nStarting Cleaning Press the  button to start spot cleaning.\nCleaning range: The robot cleans a 1.5 m \n(4.9 ft) x 1.5 m (4.9 ft) square area centered \non itself.\nSpot Cleaning\nNotes:\n • To allow the robot to automatically vacuum and return \nto the dock, start the robot from the dock. Do not move \nthe dock during cleaning.\n • Cleaning cannot start if the battery level is too low. \nAllow the robot to charge before starting the cleanup.\n • If cleaning is completed in less than 10 minutes, the \narea will be cleaned twice.\n • If the battery runs low during the cleaning cycle, the \nrobot will automatically return to the dock. After \ncharging, the robot will resume where it left off.\n • Before starting each mopping task, make sure that \nthe mop cloth has been properly installed.\nZone 1 – Cleaned\nZone 4 – Next \nZone\nZone 2 – Cleaned\nZone 3 – In \nProgress\nempty the water tank of unused water to prevent odor.\n • Remove the mopping module when not mopping.\nThe reset is complete when the WiFi indicator \nflashes slowly. The robot will then wait for a \nconnection.\nfills the zone in a zigzag pattern. In so doing, \nthe robot cleans all zones one by one, \nefficiently cleaning the house.\nNote: After spot cleaning, the robot will automatically \nreturn to the starting point and wait for orders. "
+    },
+    {
+        "id": "Q5 Pro-P8",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 8,
+        "content": "08\nNote: Placing a paused robot on the dock manually will \nend the current cleanup.\nWhen the robot is running, press any button \nto pause it, press the  button to resume \ncleaning, and press the  button to send it \nback to the dock.\nTo add water or clean the mop cloth, press \nany button to stop the robot and remove the \nmopping module. After adding water or \ncleaning the mop cloth, reinstall the mopping \nmodule and press the  button to continue.\nPause\nRefilling the Water Tank or \nCleaning the Mop Cloth\nIf the robot is paused for over 10 minutes, it \nwill go to sleep, and the power indicator will \nflash every few seconds. Press any button \nto wake the robot up.\nSleep\nNotes:\n • The robot will not go to sleep when it is charging.\n • The robot will automatically shut down if left in sleep \nmode for more than 12 hours.\nThe default Do Not Disturb (DND) period is \nfrom 22:00 to 08:00. You can use the app to \ndisable the DND mode or modify the DND \nperiod. When DND mode is activated, the \nrobot will not automatically resume cleanup, \nthe power indicator light will dim, and the \nvolume of the voice prompts will lower.\nDND Mode\nChild Lock\nPress and hold the  button to enable/\ndisable the child lock. You can also set it in \nthe app. Once enabled, the robot will not \nreact to button presses when it is stationary. \nWhen the robot is cleaning or docking, press \nany button to stop it.\nCharging\nAfter cleaning, the robot will automatically \nreturn to the dock to charge. In pause mode, \npress the  button to send the robot back \nto the dock. The power indicator will breath \nas the robot charges.\nDeactivating WiFi\nRestore Factory Settings\nTo disconnect the robot from WiFi, press the \nIf the robot does not function properly after a \nsystem reset, switch it on. Press and hold the  \n button and at the same time,  press the \nReset button until you hear the “Restoring \nfactory settings” voice prompt. The robot will \nthen be restored to factory settings. \nSystem Reset\nIf the robot does not respond when a button \nis pressed or cannot be turned off, reset the \nsystem. Press the Reset button, and the \nrobot will reset automatically.\nNote: After resetting the system, scheduled cleaning, \nWiFi, etc. will be restored to factory settings.\nError\nIf an error occurs, the power indicator will \nflash red and a voice alert will sound.\nNotes:\n • The robot will go to sleep automatically if left in a \nmalfunctioning state for over 10 minutes.\n • Placing a malfunctioning robot on the dock manually \nwill end the current cleanup.\nNote: If the robot fails to find the dock, it will automatically \nreturn to its starting location. Place the robot on the \ndock manually to recharge.\nC1-1—Main Brush Cover \nC1-2—Latches \nC1-3—Main Brush Bearings\nC1-4—Main Brush Caps\nC1-5—Main Brushes\nRoutine MaintenanceC\n* Clean every 2 weeks and replace every 6-12 months.\nC1  Main Brushes\nC1-6—Turn over the robot and press the \nlatches to remove the main brush cover.\nPull out the main brush caps.C1-8—\nAfter removing the tangled hair or \ndirt at both ends of the main brushes, \nreinstall them, press on the main brush \ncover to lock it in place until hear a “click”. \nMake sure that the main brush cover \nhas been properly attached. \nC1-9—\nRemove the main brush and pull out \nthe main brush bearing.\nC1-7—\nReset button until you hear a voice message. \nThen wait for 5 minutes and the WiFi will be \nautomatically deactivated. If you want to \nreconnect, please follow the related \nconnecting instructions."
+    },
+    {
+        "id": "Q5 Pro-P9",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 9,
+        "content": "09\nNotes:\n • Main brushes should be wiped down with a wet cloth \nand left to dry away from direct sunlight.\n • Do not use corrosive cleaning fluids or disinfectants to \nclean the main brushes.\nClean the main wheels with a soft, dry cloth.\n* Clean monthly.\nC4  Main Wheels\nThe omnidirectional wheel bracket cannot be removed.Note:\nRinse the wheel and the axle with \nwater to remove any hair and dirt. \nDry and reattach the wheel, pressing \nit firmly in place.\nC3-2—\nC5 Dustbin and Washable Filter\n* Clean every week and filter should be replaced every \n6-12 months.\nNote: To prevent blockage, only use clean water without \nany cleaning liquid.\nNote: Do not touch the surface of the filter with your \nhands, brush, or hard objects to avoid potential damage.\nNote: Purchase an additional filter and alternate if necessary.\nC9 Robot Sensors\n* Clean monthly.\nC6 Adjustable Water Tank\n* Clean as required.\nC9-1—Dock Locator\nC9-2—Wall Sensor\nC9-3—Four Cliff Sensors\nUse a soft, dry cloth to wipe all sensors, \nincluding:\nC5-1— Press the dustbin latch and slide the \ndustbin backwards.\nC5-2— Remove the washable filter and \nempty the dustbin.\nC5-3— Fill the dustbin with clean water. \nGently shake the dustbin, and then \npour out the dirty water.\nC6-1— Open the water tank and fill it with \nclean water.\nC6-2— Close the water tank and shake it \ngently.\nC6-3— Pour out the remaining water as shown.\nC5-4— Rinse the washable filter repeatedly and \ntap it to remove as much dirt as possible.\nC5-5— Leave the dustbin and the washable \nfilter to dry thoroughly and reinstall \nthem.\nC7 Mop Cloth\n* Clean after each use and replace every 3-6 months.\nRemove the mop cloth from the mopping \nmodule. Clean and air dry the mop cloth. \nNotes:\n • After cleaning, always remove the mop cloth to prevent \ndirty water from leaching back into the water tank.\n • A dirty mop cloth will affect the mopping performance.\nClean it before use.\n* Replace them every 1-3 months.\nC8 Filter Components\nNote: To ensure cleaning performance, replace the filter \ncomponents every 1-3 months, depending on the water \nquality and how often you use the robot.\nClean the charging contacts of the dock and \nthe robot with a soft, dry cloth.\n1. Move your finger along the notch to \nremove each filter.  \n2. Insert new filter components and make \nsure they are properly installed.\nC10 Charging Contact Areas\n* Clean as required.\nThe robot is equipped with a high-\nperformance lithium-ion rechargeable \nbattery pack. To maintain battery \nperformance, keep the robot charged during \nnormal use.\nBattery\nNote: If the robot will be left unused for a long period, \nturn it off and charge it at least every three months to \navoid battery damage caused by over-discharge.\n1. Unscrew the side brush screw.\n2. Remove and clean the side brush. Reinstall \nthe brush and tighten the screw.\nUse a tool, such as a small screwdriver, \nto pry out the axle and take out the \nwheel.\nC3-1—\n* Clean monthly and replace every 3-6 months.\nC2  Side Brush\n* Clean as required.\nC3  Omnidirectional Wheel"
+    },
+    {
+        "id": "Q5 Pro-P10",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 10,
+        "content": "10\nBasic Parameters\nRobot\nNote: The serial number is on a sticker on the underside \nof the robot.\nQ50ULEModel\n14.4V/5200mAh (TYP) \nlithium-ion batteryBattery\n< 6 hoursCharging Time\nRated Input 20VDC 1.2A\nCharging Dock\n14.4V/5200mAh (TYP) \nlithium-ion battery\nCharging \nBattery\nCDZ12RR or CDZ20RRModel\n28WRated Power\n100-240VACRated Input\n20VDC 1.2ARated Output\n50-60HzRated Frequency"
+    },
+    {
+        "id": "Q5 Pro-P11",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 11,
+        "content": "11\nUnable to power on \nUnable to charge     \nSlow charging speed\nUnable to return to dock\nAbnormal behavior \nNoise during cleaning   \nPoor cleaning performance\nand/or leaking dust\nProblem\nUnable to connect to WiFi \n • Battery low. Put the robot on the dock and charge it before use. \n • Battery temperature too low or too high. Only use the robot within the range of \n4-40°C (39-104°F).\n • Check that both ends of the power cable are properly connected and confirm that \nthe dock indicator is on. \n • If the contact is poor, clean the charging contacts of the dock and the robot. \n • To maintain the battery life, the robot automatically reduces the charging speed when \nit is charged in an environment at a high or low temperature. \n • Charging contacts dirty. Clean them with a dry cloth.\n • There are too many obstacles near the dock. Move it to an open area. \n • The robot is too far from the dock. Place it closer and retry.\n • Restart the robot.\n • The main brushes, side brush, or main wheels may be jammed. Turn off the robot \nand clean them. \n • The omnidirectional wheel is jammed. Use a screwdriver to remove it for cleaning.\n • The dustbin is full and needs emptying. \n • The filter is blocked and needs cleaning. \n • The main brushes are tangled up and need cleaning.  \nSolution\n • WiFi disabled. Reset the WiFi and try again. \n • Poor WiFi signal. Move the robot to an area with good WiFi reception. \n • Abnormal WiFi connection. Reset the WiFi, download the latest mobile app, and retry. \n • Unable to connect to WiFi abruptly. There may be an error with your router settings. \nContact Roborock Customer Service for help with troubleshooting.\nCommon Issues"
+    },
+    {
+        "id": "Q5 Pro-P12",
+        "model": "Q5 Pro",
+        "source": "Q5_Pro.pdf",
+        "source_url": "https://support.roborock.com/hc/en-us/articles/46373590774809",
+        "page": 12,
+        "content": "12\nCommon Issues\nScheduled Cleaning is not working  • Battery low. Scheduled cleaning can only begin when the battery level is above 20%.\nIs power always being drawn when \nthe robot is on the dock?\n • The robot will draw power while it is docked to maintain battery performance, but the power \nconsumption is extremely low.\nProblem Solution\nDoes the robot need to be \ncharged for at least 16 hours for \nthe first three uses?\nNo or little water during mopping  \n • No. The lithium-ion battery has no memory effect. The robot can be used any time after it \nhas been fully charged once.\n • Check whether there is water in the water tank; adjust up the water flow; wash the mop \ncloth; replace the filter; check the manual for instructions on how to correctly install the \nmop.\nCleaning does not resume after \nrecharging\nThe robot cannot return to the \ndock after spot cleaning or when it \nhas been moved manually\nThe robot begins to miss certain spots\n • After spot cleaning or a significant position change, the robot will re-generate the map. If \nthe dock is too far away, the robot may not be able to return for recharging and must be \nplaced on the dock manually.\n • The wall sensor or cliff sensors may be dirty. Clean them with a soft, dry cloth.\nToo much water during mopping  • Make sure that the water tank stopper is properly installed; adjust down the water flow; make sure that the filter is properly installed.\n • Make sure that the robot is not in DND mode. DND mode will prevent auto top-up. If the \nrobot is placed manually on the dock before it is recharged automatically, it will not be \nable to continue cleanup."
+    }
+]

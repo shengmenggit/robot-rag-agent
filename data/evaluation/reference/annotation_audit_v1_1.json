@@ -1,0 +1,4804 @@
+{
+  "split": "test",
+  "scope": "原检索预测保持不变，仅修订等价证据标注后重新计分；没有算法改动。",
+  "dataset_version": "robot_support_acceptance_v1_1",
+  "dataset_sha256": "146a1d477ba0647ed3fa8cff829b2b92cadb746d1c5e67481a1717d7040e5d64",
+  "knowledge_sha256": "2f20872e3ff2964328fdd435421ef97943715beade47e94957056751daa35de1",
+  "question_count": 80,
+  "created_at": "2026-12-23T13:45:04.606988+08:00",
+  "source_sha256": {
+    "query_rewrite.py": "c5a86d90927e3066daebc529dc751cec8de321daf4d67cd062ba0a50534c5be9",
+    "chroma_store.py": "adbdb294518e54434f9fb917123e84628664dfae639bfc96429bef15b95c42a9",
+    "bm25_search.py": "f3e849963c0e55c6197a491e2a31a94ac7c494756e1b9b278a7a0e4ec2ab23c1",
+    "hybrid_search.py": "83361f711cda61086f279d7bf6c05dc1e8e327d4c29d4222a5c695568fe902fd",
+    "reranker.py": "d679552be7f276448c47c8ce73681f90d7a54aca2896c2baa902a50eddc1eab4"
+  },
+  "collection_configuration": {
+    "hnsw": {
+      "space": "cosine",
+      "ef_construction": 100,
+      "ef_search": 100,
+      "max_neighbors": 16,
+      "resize_factor": 1.2,
+      "sync_threshold": 1000
+    },
+    "spann": null,
+    "embedding_function": null
+  },
+  "recall_per_route": 8,
+  "rrf_candidates": 8,
+  "evaluation_top_k": 5,
+  "warmup_seconds": 25.665347099999963,
+  "new_rewrite_function_calls": 0,
+  "rewrite_cache_hits": 0,
+  "rewrite_status_counts": {
+    "rewritten": 80
+  },
+  "blocked_by_clarification": 0,
+  "summary": {
+    "vector": {
+      "recall_at_3": 0.2875,
+      "recall_at_5": 0.4125,
+      "complete_at_3": 0.275,
+      "mrr_at_5": 0.265625
+    },
+    "hybrid": {
+      "recall_at_3": 0.625,
+      "recall_at_5": 0.8,
+      "complete_at_3": 0.625,
+      "mrr_at_5": 0.49354166666666666
+    },
+    "hybrid_rerank": {
+      "recall_at_3": 0.825,
+      "recall_at_5": 0.9375,
+      "complete_at_3": 0.825,
+      "mrr_at_5": 0.7277083333333333
+    }
+  },
+  "details": [
+    {
+      "id": "TEST001",
+      "product_model": "S8",
+      "question": "开始清扫前，地上的电线和易碎品应该怎么处理？",
+      "rewrite": {
+        "resolved_question": "S8开始清扫前，地上的电线和易碎品应该怎么处理？",
+        "keyword_query": "before cleaning remove cables fragile objects preparation",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0284080000001268,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022236400000110734,
+      "rerank_seconds": 0.7148434999999154,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P5-C2",
+            "S8-P6-C3",
+            "S8-P12-C5",
+            "S8-P10-S2-C1",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P5-C2",
+            "S8-P5-C3",
+            "S8-P6-C3",
+            "S8-P5-C1",
+            "S8-P12-C5"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P5-C2",
+            "S8-P5-C1",
+            "S8-P7-C1",
+            "S8-P11-C1",
+            "S8-P5-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "id": "TEST002",
+      "product_model": "S8",
+      "question": "机器人要在有跌落风险的高处使用，应该增加什么防护？",
+      "rewrite": {
+        "resolved_question": "S8扫地机器人在有跌落风险的高处使用时，应该增加什么防护？",
+        "keyword_query": "robot vacuum high place fall risk protection cliff sensor",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.6233954000008453,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.019954600000346545,
+      "rerank_seconds": 0.7406025000000227,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P11-C5",
+            "S8-P5-C1",
+            "S8-P5-C2",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P10-S2-C1",
+            "S8-P12-C1",
+            "S8-P11-C5",
+            "S8-P13-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P11-C2",
+            "S8-P6-C3",
+            "S8-P13-C3",
+            "S8-P5-C1",
+            "S8-P12-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        }
+      }
+    },
+    {
+      "id": "TEST003",
+      "product_model": "S8",
+      "question": "地上有还在燃烧的烟头，可以让机器人直接清扫吗？",
+      "rewrite": {
+        "resolved_question": "地上有还在燃烧的烟头，可以让S8机器人直接清扫吗？",
+        "keyword_query": "burning cigarette butt robot vacuum clean safety",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9249731999998403,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020921899999848392,
+      "rerank_seconds": 0.7134006000005684,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P6-C3",
+            "S8-P10-S2-C1",
+            "S8-P5-C3",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P5-C2",
+            "S8-P6-C3",
+            "S8-P10-S2-C1",
+            "S8-P9-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C3",
+            "S8-P5-C2",
+            "S8-P6-C3",
+            "S8-P9-C2",
+            "S8-P5-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST004",
+      "product_model": "S8",
+      "question": "碎玻璃和钉子能让机器人吸走吗？",
+      "rewrite": {
+        "resolved_question": "S8扫地机器人能吸走碎玻璃和钉子吗？",
+        "keyword_query": "S8 robot vacuum pick up broken glass nails",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1419498999994175,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020419800000126997,
+      "rerank_seconds": 0.6867850999997245,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P6-C3",
+            "S8-P11-C5",
+            "S8-P5-C3",
+            "S8-P8-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P6-C3",
+            "S8-P5-C2",
+            "S8-P11-C5",
+            "S8-P9-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C2",
+            "S8-P1-C1",
+            "S8-P9-C3",
+            "S8-P6-C3",
+            "S8-P5-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        }
+      }
+    },
+    {
+      "id": "TEST005",
+      "product_model": "S8",
+      "question": "机器人停着时，可以让孩子坐在上面吗？",
+      "rewrite": {
+        "resolved_question": "S8扫地机器人停止时，可以让孩子坐在上面吗？",
+        "keyword_query": "robot stopped child sit on it safety",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9946664999997665,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020641099999920698,
+      "rerank_seconds": 0.7554196000000957,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P6-C1",
+            "S8-P6-C3",
+            "S8-P8-C5",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P8-C5",
+            "S8-P10-S2-C1",
+            "S8-P9-C6",
+            "S8-P6-C1",
+            "S8-P6-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C6",
+            "S8-P6-C1",
+            "S8-P8-C5",
+            "S8-P6-C3",
+            "S8-P9-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        }
+      }
+    },
+    {
+      "id": "TEST006",
+      "product_model": "S8",
+      "question": "准备清洁维护设备前，电源方面要做什么？",
+      "rewrite": {
+        "resolved_question": "准备清洁维护S8设备前，电源方面要做什么？",
+        "keyword_query": "power off before cleaning maintenance",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.933300199999394,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020864000000074157,
+      "rerank_seconds": 0.5514464999996562,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P5-C2",
+            "S8-P10-S2-C1",
+            "S8-P1-C1",
+            "S8-P4-C1",
+            "S8-P5-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P5-C2",
+            "S8-P4-C1",
+            "S8-P5-C3",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P5-C3",
+            "S8-P5-C2",
+            "S8-P10-S2-C1",
+            "S8-P6-C3",
+            "S8-P9-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST007",
+      "product_model": "S8",
+      "question": "第一次让机器人清扫，需要有人跟着观察吗？",
+      "rewrite": {
+        "resolved_question": "S8第一次让机器人清扫时，需要有人跟着观察吗？",
+        "keyword_query": "first cleaning run need to monitor robot",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.820858799999769,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.019699899999977788,
+      "rerank_seconds": 0.5994637000003422,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P10-S2-C1",
+            "S8-P6-C3",
+            "S8-P5-C3",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P9-C8",
+            "S8-P1-C1",
+            "S8-P13-C1",
+            "S8-P10-S2-C1",
+            "S8-P9-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C1",
+            "S8-P13-C3",
+            "S8-P6-C3",
+            "S8-P5-C3",
+            "S8-P9-C8"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        }
+      }
+    },
+    {
+      "id": "TEST008",
+      "product_model": "S8",
+      "question": "充电座两侧和正前方分别要留出多少空间？",
+      "rewrite": {
+        "resolved_question": "S8充电座两侧和正前方分别要留出多少空间？",
+        "keyword_query": "charging dock clearance space sides front",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.6998600999995688,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020388800000546325,
+      "rerank_seconds": 0.6682186999996702,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P10-S2-C1",
+            "S8-P5-C2",
+            "S8-P4-C1",
+            "S8-P3-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P7-C6",
+            "S8-P10-S2-C1",
+            "S8-P13-C2",
+            "S8-P5-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P7-C6",
+            "S8-P7-C7",
+            "S8-P13-C2",
+            "S8-P6-C4",
+            "S8-P8-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST009",
+      "product_model": "S8",
+      "question": "为什么充电座不能放在阳光直射处，也不能挡住定位信标？",
+      "rewrite": {
+        "resolved_question": "为什么S8的充电座不能放在阳光直射处，也不能挡住定位信标？",
+        "keyword_query": "charging dock sunlight direct positioning beacon obstruction",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.5825025000003734,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020351000000118802,
+      "rerank_seconds": 0.6412712000001193,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P7-C7",
+            "S8-P10-S2-C1",
+            "S8-P5-C2",
+            "S8-P11-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P7-C7",
+            "S8-P10-S3-C2",
+            "S8-P10-S2-C1",
+            "S8-P5-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P7-C7",
+            "S8-P6-C4",
+            "S8-P7-C4",
+            "S8-P12-C2",
+            "S8-P10-S3-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST010",
+      "product_model": "S8",
+      "question": "充电座通电时和机器人正在充电时，座上的指示灯有什么区别？",
+      "rewrite": {
+        "resolved_question": "S8充电座通电时和机器人正在充电时，座上的指示灯有什么区别？",
+        "keyword_query": "charging dock indicator light difference powered on vs robot charging",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9443025999999008,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.029429500000333064,
+      "rerank_seconds": 0.745900700000675,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P11-C3",
+            "S8-P11-C5",
+            "S8-P1-C1",
+            "S8-P5-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P8-C5",
+            "S8-P7-C7",
+            "S8-P6-C3",
+            "S8-P6-C1",
+            "S8-P11-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P7-C7",
+            "S8-P7-C3",
+            "S8-P12-C1",
+            "S8-P8-C5",
+            "S8-P6-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST011",
+      "product_model": "S8",
+      "question": "家里是木地板，充电座附近需要放防潮垫吗？",
+      "rewrite": {
+        "resolved_question": "S8在木地板上使用，充电座附近需要放防潮垫吗？",
+        "keyword_query": "wood floor charging dock moisture-proof mat",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0347662000003766,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02187829999911628,
+      "rerank_seconds": 0.7421018000004551,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P5-C2",
+            "S8-P1-C1",
+            "S8-P10-S2-C1",
+            "S8-P4-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P5-C1",
+            "S8-P7-C5",
+            "S8-P5-C2",
+            "S8-P7-C6"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P7-C5",
+            "S8-P7-C6",
+            "S8-P6-C4",
+            "S8-P6-C3",
+            "S8-P5-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST012",
+      "product_model": "S8",
+      "question": "这个型号可以连接哪两个手机应用？",
+      "rewrite": {
+        "resolved_question": "S8可以连接哪两个手机应用？",
+        "keyword_query": "S8 compatible mobile app",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8223035999999411,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020048899999892456,
+      "rerank_seconds": 0.6303569000001517,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P4-C1",
+            "S8-P10-S2-C1",
+            "S8-P1-C1",
+            "S8-P6-C4",
+            "S8-P3-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P8-C3",
+            "S8-P4-C1",
+            "S8-P10-S2-C1",
+            "S8-P12-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P7-C4",
+            "S8-P8-C3",
+            "S8-P12-C4",
+            "S8-P4-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "id": "TEST013",
+      "product_model": "S8",
+      "question": "家里只有5GHz无线网络，这个型号可以直接连吗？",
+      "rewrite": {
+        "resolved_question": "S8扫地机器人可以直接连接只有5GHz的无线网络吗？",
+        "keyword_query": "S8 robot vacuum 5GHz Wi-Fi network connection support",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0919423000004826,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.019707399999788322,
+      "rerank_seconds": 0.6101351999996041,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P8-C5",
+            "S8-P10-S1-C2",
+            "S8-P8-C7",
+            "S8-P1-C1",
+            "S8-P12-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P12-C4",
+            "S8-P8-C7",
+            "S8-P12-C3",
+            "S8-P8-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C3",
+            "S8-P8-C7",
+            "S8-P12-C4",
+            "S8-P9-C2",
+            "S8-P8-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST014",
+      "product_model": "S8",
+      "question": "机器人放在座上充电时，能不能直接关机？",
+      "rewrite": {
+        "resolved_question": "S8机器人在充电座上充电时，能不能直接关机？",
+        "keyword_query": "robot on charging dock power off",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8054213999994317,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022559699999874283,
+      "rerank_seconds": 0.7714334000002054,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P5-C3",
+            "S8-P11-C3",
+            "S8-P6-C3",
+            "S8-P1-C1",
+            "S8-P7-C7"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P8-C5",
+            "S8-P7-C7",
+            "S8-P7-C4",
+            "S8-P5-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P7-C3",
+            "S8-P7-C7",
+            "S8-P7-C4",
+            "S8-P8-C5",
+            "S8-P11-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        }
+      }
+    },
+    {
+      "id": "TEST015",
+      "product_model": "S8",
+      "question": "换了路由器密码后连接不上，说明书建议怎样重新配网？",
+      "rewrite": {
+        "resolved_question": "S8换了路由器密码后连接不上，说明书建议怎样重新配网？",
+        "keyword_query": "S8 router password changed cannot connect re-pair network Wi-Fi setup",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.4937725999998293,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022109200000159035,
+      "rerank_seconds": 0.603971300000012,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P4-C1",
+            "S8-P10-S2-C1",
+            "S8-P10-S1-C2",
+            "S8-P8-C7",
+            "S8-P8-C6"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P8-C6",
+            "S8-P8-C5",
+            "S8-P12-C3",
+            "S8-P4-C1",
+            "S8-P10-S2-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P12-C4",
+            "S8-P10-S1-C2",
+            "S8-P8-C6",
+            "S8-P12-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        }
+      }
+    },
+    {
+      "id": "TEST016",
+      "product_model": "S8",
+      "question": "第一次使用拖地功能前，地面建议先吸尘几遍？",
+      "rewrite": {
+        "resolved_question": "S8第一次使用拖地功能前，地面建议先吸尘几遍？",
+        "keyword_query": "first time using mopping function pre-vacuum floor how many times",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0557982999998785,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021400599999651604,
+      "rerank_seconds": 0.7422260000003007,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P10-S2-C1",
+            "S8-P6-C3",
+            "S8-P6-C4",
+            "S8-P5-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P8-C4",
+            "S8-P13-C1",
+            "S8-P10-S2-C1",
+            "S8-P7-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P8-C4",
+            "S8-P6-C3",
+            "S8-P13-C1",
+            "S8-P6-C4",
+            "S8-P7-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST017",
+      "product_model": "S8",
+      "question": "水箱里要加清洁剂，说明书对品牌有什么要求？",
+      "rewrite": {
+        "resolved_question": "S8的水箱里要加清洁剂，说明书对品牌有什么要求？",
+        "keyword_query": "water tank cleaning solution brand requirements",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8329808999997113,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02182840000023134,
+      "rerank_seconds": 0.6646749999999884,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P6-C4",
+            "S8-P5-C2",
+            "S8-P4-C1",
+            "S8-P10-S2-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P8-C5",
+            "S8-P1-C1",
+            "S8-P13-C1",
+            "S8-P5-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P8-C2",
+            "S8-P6-C4",
+            "S8-P8-C5",
+            "S8-P4-C1",
+            "S8-P8-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST018",
+      "product_model": "S8",
+      "question": "往水箱加热水可以吗，为什么？",
+      "rewrite": {
+        "resolved_question": "S8的水箱可以加热水吗？为什么？",
+        "keyword_query": "S8 water tank hot water allowed why",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9162908000007519,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.01994139999987965,
+      "rerank_seconds": 0.647724799999196,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P10-S2-C1",
+            "S8-P12-C1",
+            "S8-P8-C5",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P8-C5",
+            "S8-P6-C4",
+            "S8-P1-C1",
+            "S8-P8-C2",
+            "S8-P10-S2-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P8-C2",
+            "S8-P1-C1",
+            "S8-P8-C5",
+            "S8-P8-C1",
+            "S8-P8-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST019",
+      "product_model": "S8",
+      "question": "安装拖布前，要先把拖布处理到什么湿度？",
+      "rewrite": {
+        "resolved_question": "S8安装拖布前，要先把拖布处理到什么湿度？",
+        "keyword_query": "mop pad moisture before installation",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.2059235999995508,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020875499999419844,
+      "rerank_seconds": 0.6689489000000322,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P1-C1",
+            "S8-P6-C4",
+            "S8-P8-C3",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P1-C1",
+            "S8-P10-S2-C1",
+            "S8-P4-C1",
+            "S8-P9-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P13-C2",
+            "S8-P8-C3",
+            "S8-P9-C4",
+            "S8-P11-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "id": "TEST020",
+      "product_model": "S8",
+      "question": "暂时只吸尘不拖地，拖布支架和水箱应该怎么处理？",
+      "rewrite": {
+        "resolved_question": "S8暂时只吸尘不拖地时，拖布支架和水箱应该怎么处理？",
+        "keyword_query": "S8 vacuum only mopping pad bracket water tank handling",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0611368999998376,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020639800000026298,
+      "rerank_seconds": 0.6879990000006728,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P5-C2",
+            "S8-P6-C4",
+            "S8-P1-C1",
+            "S8-P10-S2-C1",
+            "S8-P8-C5"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P8-C5",
+            "S8-P10-S5-C1",
+            "S8-P5-C2",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P8-C5",
+            "S8-P8-C1",
+            "S8-P1-C1",
+            "S8-P8-C2",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST021",
+      "product_model": "S8",
+      "question": "定点清扫覆盖的是多大的区域？",
+      "rewrite": {
+        "resolved_question": "S8的定点清扫覆盖的是多大的区域？",
+        "keyword_query": "spot cleaning coverage area size",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9683258000004571,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02148899999974674,
+      "rerank_seconds": 0.6091758000002301,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P10-S2-C1",
+            "S8-P3-C1",
+            "S8-P4-C1",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C4",
+            "S8-P7-C5",
+            "S8-P10-S2-C1",
+            "S8-P9-C2",
+            "S8-P3-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C2",
+            "S8-P7-C5",
+            "S8-P9-C1",
+            "S8-P10-S2-C1",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST022",
+      "product_model": "S8",
+      "question": "完成定点清扫后，它会回到哪里？",
+      "rewrite": {
+        "resolved_question": "S8完成定点清扫后会回到哪里？",
+        "keyword_query": "after spot cleaning return to dock",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.705627899999854,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.019069399999352754,
+      "rerank_seconds": 0.46476130000064586,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P6-C4",
+            "S8-P1-C1",
+            "S8-P13-C4",
+            "S8-P4-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P13-C4",
+            "S8-P10-S2-C1",
+            "S8-P13-C3",
+            "S8-P6-C4",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P13-C3",
+            "S8-P9-C2",
+            "S8-P13-C4",
+            "S8-P9-C1",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        }
+      }
+    },
+    {
+      "id": "TEST023",
+      "product_model": "S8",
+      "question": "暂停后放着不动多久会休眠，怎么唤醒？",
+      "rewrite": {
+        "resolved_question": "S8扫地机器人暂停后放置多久会休眠？休眠后怎么唤醒？",
+        "keyword_query": "pause sleep timeout wake up",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8210220000000845,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02531100000032893,
+      "rerank_seconds": 0.6988467999999557,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P10-S2-C1",
+            "S8-P8-C5",
+            "S8-P6-C3",
+            "S8-P5-C3"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "complete_at_3": 0,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P6-C3",
+            "S8-P9-C4",
+            "S8-P10-S2-C1",
+            "S8-P9-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P9-C4",
+            "S8-P9-C8",
+            "S8-P9-C2",
+            "S8-P10-S2-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST024",
+      "product_model": "S8",
+      "question": "机器人一直休眠，会不会自己关机？",
+      "rewrite": {
+        "resolved_question": "S8机器人一直休眠，会不会自己关机？",
+        "keyword_query": "robot sleep mode auto power off",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8289193999999043,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02174250000007305,
+      "rerank_seconds": 0.6874001999995016,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P10-S2-C1",
+            "S8-P10-S1-C1",
+            "S8-P12-C3",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P10-S1-C1",
+            "S8-P8-C5",
+            "S8-P10-S2-C1",
+            "S8-P9-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P10-S1-C1",
+            "S8-P9-C4",
+            "S8-P8-C5",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST025",
+      "product_model": "S8",
+      "question": "机器人在充电时也会进入休眠吗？",
+      "rewrite": {
+        "resolved_question": "S8机器人在充电时也会进入休眠吗？",
+        "keyword_query": "robot charging sleep mode",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8619252000007691,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021442199999910372,
+      "rerank_seconds": 0.607028000000355,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P10-S2-C1",
+            "S8-P5-C3",
+            "S8-P6-C3",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P7-C7",
+            "S8-P10-S2-C1",
+            "S8-P13-C2",
+            "S8-P5-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P9-C8",
+            "S8-P7-C7",
+            "S8-P13-C2",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST026",
+      "product_model": "S8",
+      "question": "默认免打扰时间是从几点到几点？",
+      "rewrite": {
+        "resolved_question": "S8的默认免打扰时间是从几点到几点？",
+        "keyword_query": "default do not disturb time period start end",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.6960925000003044,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.0210759000001417,
+      "rerank_seconds": 0.5976954000007026,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P9-C5",
+            "S8-P4-C1",
+            "S8-P3-C1",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P9-C6",
+            "S8-P10-S2-C1",
+            "S8-P9-C2",
+            "S8-P4-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P9-C6",
+            "S8-P4-C1",
+            "S8-P9-C3",
+            "S8-P10-S2-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST027",
+      "product_model": "S8",
+      "question": "开启免打扰后，续扫、指示灯和提示音分别有什么变化？",
+      "rewrite": {
+        "resolved_question": "S8开启免打扰后，续扫、指示灯和提示音分别有什么变化？",
+        "keyword_query": "DND mode resume cleaning indicator light sound changes",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.2765362000000096,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020918499999424967,
+      "rerank_seconds": 0.6731307000000015,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C2",
+            "S8-P10-S2-C1",
+            "S8-P4-C1",
+            "S8-P9-C5",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P9-C5",
+            "S8-P6-C2",
+            "S8-P9-C6",
+            "S8-P10-S2-C1",
+            "S8-P4-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C6",
+            "S8-P9-C5",
+            "S8-P13-C2",
+            "S8-P10-S1-C1",
+            "S8-P4-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST028",
+      "product_model": "S8",
+      "question": "电源灯白色和红色分别代表什么电量范围？",
+      "rewrite": {
+        "resolved_question": "S8的电源灯白色和红色分别代表什么电量范围？",
+        "keyword_query": "power light white red battery level",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0769626999999673,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02416799999991781,
+      "rerank_seconds": 0.745480900000075,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P10-S2-C1",
+            "S8-P6-C4",
+            "S8-P3-C1",
+            "S8-P4-C1"
+          ],
+          "recall_at_3": 0.5,
+          "recall_at_5": 0.5,
+          "complete_at_3": 0,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P6-C2",
+            "S8-P10-S2-C1",
+            "S8-P6-C4",
+            "S8-P12-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P6-C2",
+            "S8-P6-C3",
+            "S8-P12-C1",
+            "S8-P6-C4",
+            "S8-P7-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST029",
+      "product_model": "S8",
+      "question": "清扫过程中电量不足，机器人会怎么做？",
+      "rewrite": {
+        "resolved_question": "S8清扫过程中电量不足时，机器人会怎么做？",
+        "keyword_query": "low battery during cleaning robot behavior",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0045656000002054,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020296800000323856,
+      "rerank_seconds": 0.6793396000002758,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P8-C5",
+            "S8-P5-C3",
+            "S8-P12-C2",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P12-C2",
+            "S8-P11-C5",
+            "S8-P6-C3",
+            "S8-P8-C5",
+            "S8-P9-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C3",
+            "S8-P12-C2",
+            "S8-P12-C1",
+            "S8-P5-C3",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST030",
+      "product_model": "S8",
+      "question": "为什么房间不到十分钟就清扫完了，它还会再扫一遍？",
+      "rewrite": {
+        "resolved_question": "为什么S8房间不到十分钟就清扫完了，它还会再扫一遍？",
+        "keyword_query": "S8 robot vacuum cleans room in less than ten minutes then cleans again",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9718992999996772,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02084130000002915,
+      "rerank_seconds": 0.6370680999998513,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P1-C1",
+            "S8-P6-C4",
+            "S8-P4-C1",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P9-C5",
+            "S8-P10-S2-C1",
+            "S8-P9-C1",
+            "S8-P9-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C3",
+            "S8-P9-C1",
+            "S8-P9-C2",
+            "S8-P1-C1",
+            "S8-P9-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST031",
+      "product_model": "S8",
+      "question": "怎样开始清扫更有利于自动回充，过程中能移动充电座吗？",
+      "rewrite": {
+        "resolved_question": "S8怎样开始清扫更有利于自动回充，清扫过程中能移动充电座吗？",
+        "keyword_query": "start cleaning for automatic recharge; move charging dock during cleaning",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8952082999994673,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02260389999992185,
+      "rerank_seconds": 0.7380854000002728,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P6-C4",
+            "S8-P5-C2",
+            "S8-P1-C1",
+            "S8-P11-C5"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P9-C3",
+            "S8-P6-C4",
+            "S8-P12-C2",
+            "S8-P5-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P9-C3",
+            "S8-P12-C2",
+            "S8-P9-C2",
+            "S8-P6-C3",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST032",
+      "product_model": "S8",
+      "question": "装着VibraRise拖布支架清扫地毯时，会怎样处理拖布支架？",
+      "rewrite": {
+        "resolved_question": "S8装着VibraRise拖布支架清扫地毯时，会怎样处理拖布支架？",
+        "keyword_query": "VibraRise mop bracket carpet cleaning handling",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9770592000004399,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02255940000031842,
+      "rerank_seconds": 0.7474812000000384,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P9-C4",
+            "S8-P8-C1",
+            "S8-P6-C4",
+            "S8-P11-C1",
+            "S8-P12-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P9-C4",
+            "S8-P11-C1",
+            "S8-P8-C1",
+            "S8-P6-C3",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P11-C2",
+            "S8-P11-C1",
+            "S8-P8-C1",
+            "S8-P9-C4",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        }
+      }
+    },
+    {
+      "id": "TEST033",
+      "product_model": "S8",
+      "question": "主轮应该多久清洁一次，用什么擦？",
+      "rewrite": {
+        "resolved_question": "S8的主轮应该多久清洁一次，用什么擦？",
+        "keyword_query": "main wheel cleaning frequency and cleaning method",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9393360000003668,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.024263699999210075,
+      "rerank_seconds": 0.545788000000357,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S6-C1",
+            "S8-P10-S2-C1",
+            "S8-P1-C1",
+            "S8-P10-S4-C1",
+            "S8-P10-S8-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P10-S6-C1",
+            "S8-P10-S5-C1",
+            "S8-P10-S2-C1",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P10-S6-C1",
+            "S8-P6-C3",
+            "S8-P10-S3-C1",
+            "S8-P10-S5-C1",
+            "S8-P12-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST034",
+      "product_model": "S8",
+      "question": "可以用腐蚀性清洗液或消毒剂清洁主刷吗？",
+      "rewrite": {
+        "resolved_question": "S8的主刷可以用腐蚀性清洗液或消毒剂清洁吗？",
+        "keyword_query": "main brush cleaning corrosive liquid disinfectant",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9976304000001619,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.024455600000692357,
+      "rerank_seconds": 0.5868182999993223,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P5-C2",
+            "S8-P6-C4",
+            "S8-P10-S2-C1",
+            "S8-P10-S3-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P10-S3-C2",
+            "S8-P6-C3",
+            "S8-P10-S3-C1",
+            "S8-P12-C5",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P10-S3-C2",
+            "S8-P10-S3-C1",
+            "S8-P6-C3",
+            "S8-P12-C5",
+            "S8-P5-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST035",
+      "product_model": "S8",
+      "question": "清理万向轮时，万向轮的支架能拆下来吗？",
+      "rewrite": {
+        "resolved_question": "S8的万向轮清理时，万向轮的支架能拆下来吗？",
+        "keyword_query": "caster wheel bracket removable cleaning",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.7881012999996528,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022617499999796564,
+      "rerank_seconds": 0.6985363000003417,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P10-S5-C1",
+            "S8-P5-C2",
+            "S8-P1-C1",
+            "S8-P8-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P10-S5-C1",
+            "S8-P10-S2-C1",
+            "S8-P6-C3",
+            "S8-P5-C2",
+            "S8-P12-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P10-S5-C1",
+            "S8-P6-C3",
+            "S8-P12-C3",
+            "S8-P5-C2",
+            "S8-P8-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST036",
+      "product_model": "S8",
+      "question": "滤网清洗后，说明书要求留出多久彻底晾干再装回？",
+      "rewrite": {
+        "resolved_question": "S8的滤网清洗后，说明书要求留出多久彻底晾干再装回？",
+        "keyword_query": "filter air dry time after washing before reinstalling",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1159634000005099,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021927199999481672,
+      "rerank_seconds": 0.5984778000001825,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S8-C1",
+            "S8-P10-S2-C1",
+            "S8-P6-C4",
+            "S8-P1-C1",
+            "S8-P5-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P10-S8-C1",
+            "S8-P6-C2",
+            "S8-P5-C3",
+            "S8-P13-C3",
+            "S8-P10-S2-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P10-S8-C1",
+            "S8-P5-C3",
+            "S8-P6-C2",
+            "S8-P11-C3",
+            "S8-P6-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        }
+      }
+    },
+    {
+      "id": "TEST037",
+      "product_model": "S8",
+      "question": "清洗滤网时，可以用手、刷子或硬物接触滤网表面吗？",
+      "rewrite": {
+        "resolved_question": "S8清洗滤网时，可以用手、刷子或硬物接触滤网表面吗？",
+        "keyword_query": "filter cleaning hand brush hard object contact",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0231810999994195,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02112570000008418,
+      "rerank_seconds": 0.5335697000000437,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P5-C2",
+            "S8-P6-C4",
+            "S8-P1-C1",
+            "S8-P10-S2-C1",
+            "S8-P10-S3-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P5-C2",
+            "S8-P12-C5",
+            "S8-P10-S3-C2",
+            "S8-P6-C4",
+            "S8-P11-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P11-C1",
+            "S8-P5-C2",
+            "S8-P6-C4",
+            "S8-P10-S3-C2",
+            "S8-P12-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST038",
+      "product_model": "S8",
+      "question": "预约清扫对电池电量有什么要求？",
+      "rewrite": {
+        "resolved_question": "S8预约清扫对电池电量有什么要求？",
+        "keyword_query": "S8 scheduled cleaning battery level requirement",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.7041787999996814,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020630399999390647,
+      "rerank_seconds": 0.5572208000003229,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P10-S2-C1",
+            "S8-P4-C1",
+            "S8-P1-C1",
+            "S8-P5-C2",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P1-C1",
+            "S8-P6-C3",
+            "S8-P10-S2-C1",
+            "S8-P12-C4",
+            "S8-P4-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P6-C3",
+            "S8-P12-C4",
+            "S8-P12-C5",
+            "S8-P6-C2",
+            "S8-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST039",
+      "product_model": "S8",
+      "question": "说明书允许的机器人使用温度范围是多少？",
+      "rewrite": {
+        "resolved_question": "S8说明书中规定的机器人使用温度范围是多少？",
+        "keyword_query": "robot operating temperature range",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8104807999998229,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020989499999814143,
+      "rerank_seconds": 0.7705296000003727,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P12-C1",
+            "S8-P1-C1",
+            "S8-P11-C3",
+            "S8-P6-C3",
+            "S8-P9-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P12-C1",
+            "S8-P1-C1",
+            "S8-P9-C1",
+            "S8-P11-C3",
+            "S8-P9-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P12-C1",
+            "S8-P11-C3",
+            "S8-P9-C2",
+            "S8-P9-C1",
+            "S8-P6-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST040",
+      "product_model": "S8",
+      "question": "系统重置后，预约清扫和WiFi设置会怎样？",
+      "rewrite": {
+        "resolved_question": "S8系统重置后，预约清扫和WiFi设置会怎样？",
+        "keyword_query": "system reset scheduled cleaning WiFi settings",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1794195000002219,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.019803700000011304,
+      "rerank_seconds": 0.629854400000113,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "S8-P6-C2",
+            "S8-P10-S2-C1",
+            "S8-P8-C7",
+            "S8-P8-C5",
+            "S8-P10-S1-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid": {
+          "ids": [
+            "S8-P10-S1-C2",
+            "S8-P8-C7",
+            "S8-P8-C5",
+            "S8-P12-C3",
+            "S8-P6-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "S8-P12-C4",
+            "S8-P10-S1-C2",
+            "S8-P8-C7",
+            "S8-P8-C5",
+            "S8-P12-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST041",
+      "product_model": "Q5 Pro",
+      "question": "在有跌落风险的高处使用，需要做什么防护？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro在有跌落风险的高处使用时，需要做什么防护？",
+        "keyword_query": "Q5 Pro high place fall risk protection prevention cliff sensor",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9964863999994122,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.024145600000338163,
+      "rerank_seconds": 0.7442159000001993,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P4-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P6-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P5-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P5-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P12-C3",
+            "Q5 Pro-P9-C3",
+            "Q5 Pro-P6-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        }
+      }
+    },
+    {
+      "id": "TEST042",
+      "product_model": "Q5 Pro",
+      "question": "开始清扫前，电线、散落物和易碎品应该怎么收拾？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro开始清扫前，电线、散落物和易碎品应该怎么收拾？",
+        "keyword_query": "before cleaning remove cables loose objects fragile items preparation",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1820410999998785,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02399729999979172,
+      "rerank_seconds": 0.8117984000000433,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P4-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P4-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P4-C1",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P9-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST043",
+      "product_model": "Q5 Pro",
+      "question": "能不能带着拖地模块直接清扫地毯？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro能不能带着拖地模块直接清扫地毯？",
+        "keyword_query": "clean carpet with mopping module attached",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8784153000005972,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021545999999943888,
+      "rerank_seconds": 0.623111599999902,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P6-C10",
+            "Q5 Pro-P5-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P9-C4",
+            "Q5 Pro-P6-C9",
+            "Q5 Pro-P6-C10",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C9",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P6-C10",
+            "Q5 Pro-P8-C1",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        }
+      }
+    },
+    {
+      "id": "TEST044",
+      "product_model": "Q5 Pro",
+      "question": "第一次拖地前，建议先对地面吸尘几遍？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro第一次拖地前，建议先对地面吸尘几遍？",
+        "keyword_query": "before first mopping vacuum floor how many times",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.2862292999998317,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022391000000425265,
+      "rerank_seconds": 0.6378715000000739,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P9-C8",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P9-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P9-C5",
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P9-C8"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P9-C5",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P9-C4",
+            "Q5 Pro-P9-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST045",
+      "product_model": "Q5 Pro",
+      "question": "使用拖地功能时，家里有地毯应该怎么处理？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro使用拖地功能时，家里有地毯应该怎么处理？",
+        "keyword_query": "mopping function carpet handling",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8975751000007222,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020926799999870127,
+      "rerank_seconds": 0.6041092999994362,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P9-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P8-C4",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P8-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P6-C9",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST046",
+      "product_model": "Q5 Pro",
+      "question": "水箱可以直接加热水吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的水箱可以直接加热水吗？",
+        "keyword_query": "water tank hot water",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8061281999998755,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021534299999984796,
+      "rerank_seconds": 0.7683124999994106,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P3-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P12-C4",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P9-C3",
+            "Q5 Pro-P6-C8",
+            "Q5 Pro-P12-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST047",
+      "product_model": "Q5 Pro",
+      "question": "水箱使用的地板清洁剂有什么品牌要求？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的水箱使用的地板清洁剂有什么品牌要求？",
+        "keyword_query": "floor cleaning solution brand requirements for water tank",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9033515999999508,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020011199999316887,
+      "rerank_seconds": 0.7578232999994725,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P9-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P12-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P4-C1",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST048",
+      "product_model": "Q5 Pro",
+      "question": "一次连续拖地过程中，约多久需要清洗拖布以保持出水和清洁效果？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro在一次连续拖地过程中，约多久需要清洗拖布以保持出水和清洁效果？",
+        "keyword_query": "Q5 Pro mopping pad cleaning interval during continuous mopping",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.194308600000113,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021628899999996065,
+      "rerank_seconds": 0.7266650999999911,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P9-C4",
+            "Q5 Pro-P9-C5",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P9-C4",
+            "Q5 Pro-P5-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P9-C5",
+            "Q5 Pro-P6-C3",
+            "Q5 Pro-P9-C4",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST049",
+      "product_model": "Q5 Pro",
+      "question": "要增大和减小出水量，水量开关分别往哪个方向拨？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的水量开关要增大和减小出水量，分别往哪个方向拨？",
+        "keyword_query": "water flow switch increase decrease direction",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.142722199999298,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022685800000544987,
+      "rerank_seconds": 0.7261760999999751,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P6-C8",
+            "Q5 Pro-P3-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P6-C8",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P9-C4",
+            "Q5 Pro-P9-C3",
+            "Q5 Pro-P9-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C8",
+            "Q5 Pro-P12-C4",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P9-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST050",
+      "product_model": "Q5 Pro",
+      "question": "充电座应该放在什么样的地面，是否需要靠墙？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的充电座应该放在什么样的地面，是否需要靠墙？",
+        "keyword_query": "charging dock placement floor surface against wall",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9894836999992549,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02419380000083038,
+      "rerank_seconds": 0.7056060000004436,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P4-C1",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P6-C10",
+            "Q5 Pro-P4-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P6-C10",
+            "Q5 Pro-P4-C1",
+            "Q5 Pro-P5-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P6-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C4",
+            "Q5 Pro-P6-C2",
+            "Q5 Pro-P6-C10",
+            "Q5 Pro-P6-C5",
+            "Q5 Pro-P4-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST051",
+      "product_model": "Q5 Pro",
+      "question": "充电座两侧与前方需要预留多少空间？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro充电座两侧与前方需要预留多少空间？",
+        "keyword_query": "charging dock clearance space sides front",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9467473999993672,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021172800000385905,
+      "rerank_seconds": 0.6296840999993947,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P4-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P6-C6",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C6",
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P6-C9"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST052",
+      "product_model": "Q5 Pro",
+      "question": "充电座指示灯什么时候亮，什么时候熄灭？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的充电座指示灯什么时候亮，什么时候熄灭？",
+        "keyword_query": "charging dock indicator light when on when off",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9759454000004553,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020123400000557012,
+      "rerank_seconds": 0.6001554999993459,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P6-C5"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C5",
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P7-C2",
+            "Q5 Pro-P5-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST053",
+      "product_model": "Q5 Pro",
+      "question": "为了让手机应用连接体验更好，充电座附近的无线网络有什么要求？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro为了让手机应用连接体验更好，充电座附近的无线网络有什么要求？",
+        "keyword_query": "Q5 Pro mobile app connection wireless network requirements near charging dock",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.4630127999998876,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020204200000080164,
+      "rerank_seconds": 0.5672934000003806,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P11-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P11-C4"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P6-C8"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        }
+      }
+    },
+    {
+      "id": "TEST054",
+      "product_model": "Q5 Pro",
+      "question": "木地板上使用充电座，需要放防潮垫吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro在木地板上使用充电座时，需要放防潮垫吗？",
+        "keyword_query": "charging dock wooden floor moisture-proof mat",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1057934000000387,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02111460000014631,
+      "rerank_seconds": 0.7828768000008495,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P4-C1",
+            "Q5 Pro-P4-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P4-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P6-C6",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P6-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C5",
+            "Q5 Pro-P6-C6",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P6-C2",
+            "Q5 Pro-P4-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST055",
+      "product_model": "Q5 Pro",
+      "question": "阳光直射或者挡住充电座定位信标，可能产生什么问题？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的充电座定位信标被阳光直射或遮挡时，可能产生什么问题？",
+        "keyword_query": "charging dock positioning beacon sunlight direct or blocked issue",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8971903000001475,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02331529999992199,
+      "rerank_seconds": 0.783957300000111,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P11-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P5-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P11-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST056",
+      "product_model": "Q5 Pro",
+      "question": "可以用哪两个手机应用连接机器人？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro机器人可以用哪两个手机应用连接？",
+        "keyword_query": "Q5 Pro mobile app connectivity two apps",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.7689442999999301,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020853099999840197,
+      "rerank_seconds": 0.5548023999999714,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P7-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P7-C3",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P5-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P7-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P7-C3",
+            "Q5 Pro-P11-C4",
+            "Q5 Pro-P3-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P7-C3",
+            "Q5 Pro-P6-C8",
+            "Q5 Pro-P5-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "id": "TEST057",
+      "product_model": "Q5 Pro",
+      "question": "这个型号支持5GHz WiFi吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro支持5GHz WiFi吗？",
+        "keyword_query": "5GHz WiFi support",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9692629999999554,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022370499999851745,
+      "rerank_seconds": 0.45164910000039526,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P7-C3",
+            "Q5 Pro-P11-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P11-C4",
+            "Q5 Pro-P8-C9",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P3-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P7-C3",
+            "Q5 Pro-P11-C4",
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P7-C2",
+            "Q5 Pro-P8-C9"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST058",
+      "product_model": "Q5 Pro",
+      "question": "WiFi指示灯蓝色常亮五秒，代表什么状态？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的WiFi指示灯蓝色常亮五秒，代表什么状态？",
+        "keyword_query": "WiFi indicator light solid blue for five seconds status meaning",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.7856073000002652,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.024315300000125717,
+      "rerank_seconds": 0.6126243999997314,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P11-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P8-C6"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P7-C2",
+            "Q5 Pro-P8-C6"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST059",
+      "product_model": "Q5 Pro",
+      "question": "WiFi指示灯蓝色慢闪代表什么？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的WiFi指示灯蓝色慢闪代表什么？",
+        "keyword_query": "WiFi indicator light slow blinking blue meaning",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8588417000000845,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020018099999106198,
+      "rerank_seconds": 0.6146797999999762,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P7-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P7-C2",
+            "Q5 Pro-P8-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST060",
+      "product_model": "Q5 Pro",
+      "question": "电源灯变成红色，电池电量处于什么范围？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的电源灯变成红色时，电池电量处于什么范围？",
+        "keyword_query": "Q5 Pro power light red battery level range",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8685767000006308,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020203099999889673,
+      "rerank_seconds": 0.5968315999998595,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P10-C1",
+            "Q5 Pro-P4-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P5-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P10-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST061",
+      "product_model": "Q5 Pro",
+      "question": "正在充电的时候，机器人能直接关机吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro正在充电的时候，机器人能直接关机吗？",
+        "keyword_query": "robot power off while charging",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.967626200000268,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02457959999992454,
+      "rerank_seconds": 0.7100962000004074,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P12-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P6-C5"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P6-C5",
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P6-C6"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        }
+      }
+    },
+    {
+      "id": "TEST062",
+      "product_model": "Q5 Pro",
+      "question": "更换路由器配置或者忘记密码后，连不上机器人该怎么办？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro更换路由器配置或者忘记密码后，连不上机器人该怎么办？",
+        "keyword_query": "robot vacuum cannot connect after router configuration change or password forgotten",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1193417000004047,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020576599999913014,
+      "rerank_seconds": 0.6025048000001334,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P11-C4",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P7-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C4",
+            "Q5 Pro-P7-C2",
+            "Q5 Pro-P8-C5",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P12-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P7-C2",
+            "Q5 Pro-P11-C4",
+            "Q5 Pro-P8-C5",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST063",
+      "product_model": "Q5 Pro",
+      "question": "定点清扫的区域形状和尺寸是什么？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的定点清扫区域形状和尺寸是什么？",
+        "keyword_query": "spot cleaning area shape size",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.7140349000001152,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022525400000631635,
+      "rerank_seconds": 0.7412967999998727,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P5-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P7-C4",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P7-C4",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P12-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST064",
+      "product_model": "Q5 Pro",
+      "question": "定点清扫结束后，机器人会去哪里等待？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro定点清扫结束后，机器人会去哪里等待？",
+        "keyword_query": "spot cleaning completed robot returns to wait",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8806544999997641,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02109569999993255,
+      "rerank_seconds": 0.7392732999996952,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P7-C7",
+            "Q5 Pro-P5-C1",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P12-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P7-C7",
+            "Q5 Pro-P12-C3",
+            "Q5 Pro-P7-C6",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P7-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P7-C7",
+            "Q5 Pro-P12-C3",
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P7-C6",
+            "Q5 Pro-P6-C9"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST065",
+      "product_model": "Q5 Pro",
+      "question": "电量很低时能直接开始清扫吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro电量很低时能直接开始清扫吗？",
+        "keyword_query": "start cleaning when battery low",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8729241999999431,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021220700000412762,
+      "rerank_seconds": 0.5683197000007567,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P3-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P7-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST066",
+      "product_model": "Q5 Pro",
+      "question": "很小的区域不到十分钟就扫完，为什么还会重复清扫？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro在很小的区域不到十分钟就扫完，为什么还会重复清扫？",
+        "keyword_query": "Q5 Pro small area repeated cleaning why",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8205724999997983,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022727900000063528,
+      "rerank_seconds": 0.5803882999998677,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P9-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P11-C4",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P9-C8"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P11-C4",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P9-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        }
+      }
+    },
+    {
+      "id": "TEST067",
+      "product_model": "Q5 Pro",
+      "question": "为了方便自动回充，应从哪里开始清扫，清扫时能移动充电座吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro扫地机器人为了方便自动回充，应从哪里开始清扫，清扫时能移动充电座吗？",
+        "keyword_query": "start cleaning from where for auto recharge; move charging dock during cleaning",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1125856999997268,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02249530000062805,
+      "rerank_seconds": 0.7745379999996658,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P5-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P12-C4",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P7-C5"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P12-C4",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P7-C6",
+            "Q5 Pro-P5-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST068",
+      "product_model": "Q5 Pro",
+      "question": "暂停清扫后，手动把机器人放回充电座，会怎样影响本次任务？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro暂停清扫后，手动把机器人放回充电座，会怎样影响本次任务？",
+        "keyword_query": "Q5 Pro paused cleaning manual return charging dock impact current cleaning task",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0861266000001706,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022926400000869762,
+      "rerank_seconds": 0.6572486999993998,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P11-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P8-C1"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.2
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P8-C1",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P7-C6",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST069",
+      "product_model": "Q5 Pro",
+      "question": "暂停后多久会进入休眠，应该怎样唤醒？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro扫地机器人暂停后多久会进入休眠，应该怎样唤醒？",
+        "keyword_query": "pause sleep timeout wake up",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.2858063999992737,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022285299999566632,
+      "rerank_seconds": 0.593382200000633,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P8-C4",
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P8-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P8-C4",
+            "Q5 Pro-P8-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST070",
+      "product_model": "Q5 Pro",
+      "question": "机器人休眠很久后会自动关机吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro扫地机器人休眠很久后会自动关机吗？",
+        "keyword_query": "robot sleep mode auto power off",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1155893000004653,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.022075199999562756,
+      "rerank_seconds": 0.6909304000000702,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P8-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P8-C4",
+            "Q5 Pro-P12-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P12-C4",
+            "Q5 Pro-P8-C4",
+            "Q5 Pro-P8-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST071",
+      "product_model": "Q5 Pro",
+      "question": "机器人充电过程中会休眠吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro扫地机器人在充电过程中会休眠吗？",
+        "keyword_query": "does robot vacuum enter sleep mode while charging",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.1953286999996635,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021504899999854388,
+      "rerank_seconds": 0.6061859000001277,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C3",
+            "Q5 Pro-P8-C6"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P8-C4",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P8-C4",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P4-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST072",
+      "product_model": "Q5 Pro",
+      "question": "默认免打扰时段具体是什么时间？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的默认免打扰时段具体是什么时间？",
+        "keyword_query": "default do not disturb time period Q5 Pro",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8742066000004343,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.01934590000018943,
+      "rerank_seconds": 0.4727741999995487,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P3-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST073",
+      "product_model": "Q5 Pro",
+      "question": "免打扰模式会怎样影响自动续扫、电源灯和语音？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的免打扰模式会怎样影响自动续扫、电源灯和语音？",
+        "keyword_query": "Do Not Disturb mode auto resume cleaning power light voice",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0908843999995952,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020901400000184367,
+      "rerank_seconds": 0.6275723999997354,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P11-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P5-C4",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P12-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P8-C3",
+            "Q5 Pro-P8-C2",
+            "Q5 Pro-P6-C5",
+            "Q5 Pro-P8-C6",
+            "Q5 Pro-P12-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST074",
+      "product_model": "Q5 Pro",
+      "question": "清扫有噪声，发现主刷、边刷或主轮可能卡住时该怎么处理？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro清扫有噪声，发现主刷、边刷或主轮可能卡住时该怎么处理？",
+        "keyword_query": "Q5 Pro cleaning noise main brush side brush main wheel stuck troubleshooting",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8693470999996862,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.024012999999285967,
+      "rerank_seconds": 0.7684842999997272,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P11-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P5-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P8-C8",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P8-C8",
+            "Q5 Pro-P5-C1",
+            "Q5 Pro-P8-C7",
+            "Q5 Pro-P11-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST075",
+      "product_model": "Q5 Pro",
+      "question": "高温或低温环境下充电变慢，说明书怎么解释？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro在高温或低温环境下充电变慢，说明书怎么解释？",
+        "keyword_query": "high or low temperature charging slower explanation",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.8779548000002251,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.019985500000075263,
+      "rerank_seconds": 0.5901645000003555,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P10-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P10-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    },
+    {
+      "id": "TEST076",
+      "product_model": "Q5 Pro",
+      "question": "充电触点脏了导致充电慢，应该用什么清洁？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro充电触点脏了导致充电慢，应该用什么清洁？",
+        "keyword_query": "charging contacts dirty cleaning method",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.839967699999761,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.020724999999401916,
+      "rerank_seconds": 0.8410593999997218,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P5-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 1,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.25
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P9-C4",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P9-C6",
+            "Q5 Pro-P5-C1",
+            "Q5 Pro-P5-C2",
+            "Q5 Pro-P9-C4"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST077",
+      "product_model": "Q5 Pro",
+      "question": "预约清扫需要电量达到什么条件？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro预约清扫需要电量达到什么条件？",
+        "keyword_query": "scheduled cleaning battery level requirement",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 0.9645312000002377,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021354499999688414,
+      "rerank_seconds": 0.5928026999999929,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P4-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P5-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P5-C3",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST078",
+      "product_model": "Q5 Pro",
+      "question": "锂电池有记忆效应，需要反复长时间充电激活吗？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的锂电池有记忆效应，需要反复长时间充电激活吗？",
+        "keyword_query": "lithium battery memory effect activation long charging",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0096041999995577,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021506500000214146,
+      "rerank_seconds": 0.6057533000002877,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P10-C1",
+            "Q5 Pro-P9-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P12-C2",
+            "Q5 Pro-P10-C1",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P3-C1",
+            "Q5 Pro-P4-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P12-C2",
+            "Q5 Pro-P10-C1",
+            "Q5 Pro-P9-C7",
+            "Q5 Pro-P12-C1",
+            "Q5 Pro-P11-C2"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        }
+      }
+    },
+    {
+      "id": "TEST079",
+      "product_model": "Q5 Pro",
+      "question": "充电座附近障碍物太多或者距离太远，应该分别怎样改善回充？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro的充电座附近障碍物太多或者距离太远时，应该分别怎样改善回充？",
+        "keyword_query": "charging dock obstacles distance improve return to dock",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.0565716999999495,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.02279369999996561,
+      "rerank_seconds": 0.646737199999734,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P11-C3",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P4-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P7-C5"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 1.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P7-C5",
+            "Q5 Pro-P6-C7",
+            "Q5 Pro-P11-C2",
+            "Q5 Pro-P11-C1",
+            "Q5 Pro-P11-C3"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "id": "TEST080",
+      "product_model": "Q5 Pro",
+      "question": "机器人开始漏扫某些地方，说明书建议检查哪些传感器、用什么擦？",
+      "rewrite": {
+        "resolved_question": "Q5 Pro机器人开始漏扫某些地方，说明书建议检查哪些传感器、用什么擦？",
+        "keyword_query": "missed areas check sensors wipe sensor cloth",
+        "needs_clarification": false,
+        "clarification_question": "",
+        "status": "rewritten"
+      },
+      "rewrite_cache_hit": false,
+      "query_preparation_seconds": 1.2956411999994089,
+      "blocked_by_clarification": false,
+      "hybrid_retrieval_seconds": 0.021292299999913666,
+      "rerank_seconds": 0.6902626000000964,
+      "metrics": {
+        "vector": {
+          "ids": [
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P5-C1",
+            "Q5 Pro-P9-C3"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid": {
+          "ids": [
+            "Q5 Pro-P9-C3",
+            "Q5 Pro-P5-C1",
+            "Q5 Pro-P1-C1",
+            "Q5 Pro-P4-C2",
+            "Q5 Pro-P9-C2"
+          ],
+          "recall_at_3": 0,
+          "recall_at_5": 0,
+          "complete_at_3": 0,
+          "mrr_at_5": 0.0
+        },
+        "hybrid_rerank": {
+          "ids": [
+            "Q5 Pro-P9-C3",
+            "Q5 Pro-P12-C3",
+            "Q5 Pro-P9-C6",
+            "Q5 Pro-P9-C2",
+            "Q5 Pro-P5-C1"
+          ],
+          "recall_at_3": 1,
+          "recall_at_5": 1,
+          "complete_at_3": 1,
+          "mrr_at_5": 0.5
+        }
+      }
+    }
+  ],
+  "original_dataset_sha256": "9bb478fcd823b93417e3cb79737c615c88d7616c615d468dbcb3556e954bd41e",
+  "original_report_sha256": "6b4f2d950ebae63908b55254ef025d39b47cec7b35fc0427bf4eaea0b08687c7",
+  "original_report_name": "retrieval_test_20261223_134504_607950.json",
+  "original_summary": {
+    "vector": {
+      "recall_at_3": 0.275,
+      "recall_at_5": 0.4,
+      "complete_at_3": 0.2625,
+      "mrr_at_5": 0.26145833333333335
+    },
+    "hybrid": {
+      "recall_at_3": 0.59375,
+      "recall_at_5": 0.76875,
+      "complete_at_3": 0.5875,
+      "mrr_at_5": 0.483125
+    },
+    "hybrid_rerank": {
+      "recall_at_3": 0.78125,
+      "recall_at_5": 0.8875,
+      "complete_at_3": 0.775,
+      "mrr_at_5": 0.71
+    }
+  },
+  "annotation_audit": [
+    {
+      "case_id": "TEST002",
+      "group_index": 0,
+      "id": "S8-P5-C1",
+      "quotes": [
+        "Do not use this product on elevated surfaces without barriers"
+      ],
+      "reason": "同样明确要求在高处使用时设置屏障。"
+    },
+    {
+      "case_id": "TEST012",
+      "group_index": 0,
+      "id": "S8-P8-C3",
+      "quotes": [
+        "Option 2: Search for “Xiaomi Home”",
+        "Option 1: Search for “Roborock”"
+      ],
+      "reason": "同一块列出两个应用的下载入口。"
+    },
+    {
+      "case_id": "TEST012",
+      "group_index": 0,
+      "id": "S8-P8-C6",
+      "quotes": [
+        "Open the Roborock App",
+        "or open the Xiaomi Home app"
+      ],
+      "reason": "同一块明确给出使用这两个应用添加设备的方式。"
+    },
+    {
+      "case_id": "TEST041",
+      "group_index": 0,
+      "id": "Q5 Pro-P6-C1",
+      "quotes": [
+        "When using the robot in a raised area, always use a secure physical barrier"
+      ],
+      "reason": "虽然后续句子被截断，但高处使用需要物理屏障这一关键事实完整。"
+    },
+    {
+      "case_id": "TEST048",
+      "group_index": 0,
+      "id": "Q5 Pro-P6-C3",
+      "quotes": [
+        "The mop cloth should be cleaned after 60 minutes of mopping"
+      ],
+      "reason": "60分钟后清洗这一关键事实完整，不能因后续目的说明被截断而排除。"
+    },
+    {
+      "case_id": "TEST056",
+      "group_index": 0,
+      "id": "Q5 Pro-P7-C3",
+      "quotes": [
+        "Open the Roborock App",
+        "or open the Xiaomi Home app"
+      ],
+      "reason": "同一块明确列出两个可连接的应用。"
+    },
+    {
+      "case_id": "TEST076",
+      "group_index": 0,
+      "id": "Q5 Pro-P9-C6",
+      "quotes": [
+        "Clean the charging contacts of the dock and the robot with a soft, dry cloth."
+      ],
+      "reason": "维护章节同样明确说明充电触点应使用干布清洁。"
+    },
+    {
+      "case_id": "TEST079",
+      "group_index": 1,
+      "id": "Q5 Pro-P11-C2",
+      "quotes": [
+        "The robot is too far from the dock. Place it closer"
+      ],
+      "reason": "距离过远时移近这一关键处理动作完整。"
+    }
+  ],
+  "rescored_at": "2026-12-23T13:56:50.510981+08:00",
+  "original_run_new_rewrite_function_calls": 80,
+  "original_prediction_timings_preserved": true,
+  "new_model_calls_during_rescoring": 0
+}

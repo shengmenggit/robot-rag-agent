@@ -1,0 +1,990 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>扫地机器人说明书问答</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f3f6fb;
+      color: #243044;
+      font-family: "Microsoft YaHei", sans-serif;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 48px auto;
+      padding: 0 20px;
+    }
+
+    .tag {
+      color: #2563eb;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    h1 {
+      margin: 12px 0;
+      font-size: 30px;
+    }
+
+    .description {
+      color: #64748b;
+      line-height: 1.8;
+    }
+
+    .card {
+      margin-top: 24px;
+      padding: 26px;
+      background: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      box-shadow: 0 8px 28px #24304408;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: bold;
+    }
+
+    select,
+    textarea,
+    button {
+      font: inherit;
+      border-radius: 9px;
+    }
+
+    select,
+    textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #cbd5e1;
+      background: white;
+      color: #243044;
+    }
+
+    textarea {
+      min-height: 130px;
+      resize: vertical;
+      line-height: 1.7;
+    }
+
+    select:focus,
+    textarea:focus {
+      outline: 2px solid #bfdbfe;
+      border-color: #2563eb;
+    }
+
+    .field {
+      margin-bottom: 20px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    button {
+      padding: 12px 24px;
+      border: none;
+      background: #2563eb;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:disabled {
+      opacity: 0.6;
+      cursor: wait;
+    }
+
+    .secondary {
+      background: #e2e8f0;
+      color: #334155;
+    }
+
+    #session-info {
+      margin-bottom: 0;
+      color: #64748b;
+      font-size: 13px;
+      line-height: 1.7;
+    }
+
+    #status {
+      min-height: 24px;
+      margin-bottom: 0;
+      color: #64748b;
+      line-height: 1.7;
+    }
+
+    #status.error {
+      color: #b91c1c;
+    }
+
+    #progress-list {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .progress-item {
+      display: flex;
+      gap: 12px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      background: #f8fafc;
+      line-height: 1.7;
+    }
+
+    .progress-time {
+      flex-shrink: 0;
+      min-width: 65px;
+      color: #64748b;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-item.active {
+      background: #eff6ff;
+      color: #1d4ed8;
+    }
+
+    .progress-item.done {
+      background: #f0fdf4;
+      color: #166534;
+    }
+
+    .progress-item.error {
+      background: #fef2f2;
+      color: #b91c1c;
+    }
+
+    #answer-question {
+      color: #64748b;
+      line-height: 1.7;
+      overflow-wrap: anywhere;
+    }
+
+    #answer {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      line-height: 1.9;
+    }
+
+    #sources,
+    .history-item ul {
+      padding-left: 22px;
+      line-height: 1.8;
+    }
+
+    #sources li,
+    .history-item li {
+      margin-bottom: 14px;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: #2563eb;
+    }
+
+    #timing {
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+      line-height: 1.8;
+    }
+
+    .history-item {
+      padding: 16px 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .history-item:last-child {
+      border-bottom: none;
+    }
+
+    .history-question {
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .history-answer {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        margin: 28px auto;
+        padding: 0 14px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .actions button {
+        flex: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <div class="tag">产品支持 · 说明书问答</div>
+
+    <h1>扫地机器人说明书问答</h1>
+
+    <p class="description">
+      选择设备型号，描述你的问题。
+      支持连续追问、历史恢复和参考来源查看。
+    </p>
+
+    <section class="card">
+      <form id="chat-form">
+
+        <div class="field">
+          <label for="model">产品型号</label>
+
+          <select id="model">
+            <option value="S8">S8</option>
+            <option value="Q5 Pro">Q5 Pro</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="question">你的问题</label>
+
+          <textarea
+            id="question"
+            maxlength="1000"
+            placeholder="例如：如何清理尘盒？回答后可以继续追问：多久清理一次？"
+            required
+          ></textarea>
+        </div>
+
+        <div class="actions">
+          <button id="send-button" type="submit">
+            查询说明书
+          </button>
+
+          <button
+            id="new-chat"
+            type="button"
+            class="secondary"
+            title="开始另一段对话，旧记录仍保留在数据库中"
+          >
+            新会话
+          </button>
+        </div>
+
+        <p id="session-info"></p>
+
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="progress-panel" class="card" hidden>
+      <h2>处理进度</h2>
+      <ol id="progress-list"></ol>
+    </section>
+
+    <section id="result" class="card" hidden>
+      <h2>客服回复</h2>
+
+      <p id="answer-question"></p>
+
+      <div id="answer"></div>
+
+      <p id="timing"></p>
+
+      <div id="sources-section" hidden>
+        <h3>参考来源</h3>
+        <ul id="sources"></ul>
+      </div>
+    </section>
+
+    <details id="history-panel" class="card" hidden>
+      <summary>
+        会话历史：最近 <span id="history-count">0</span> 轮
+      </summary>
+
+      <div id="history-list"></div>
+    </details>
+  </main>
+
+  <script>
+    const form = document.getElementById("chat-form");
+    const button = document.getElementById("send-button");
+    const newChatButton = document.getElementById("new-chat");
+    const modelSelect = document.getElementById("model");
+    const questionInput = document.getElementById("question");
+
+    const statusText = document.getElementById("status");
+    const sessionInfo = document.getElementById("session-info");
+
+    const progressPanel = document.getElementById("progress-panel");
+    const progressList = document.getElementById("progress-list");
+
+    const resultBox = document.getElementById("result");
+    const answerQuestion = document.getElementById("answer-question");
+    const answerText = document.getElementById("answer");
+    const timingText = document.getElementById("timing");
+    const sourceList = document.getElementById("sources");
+    const sourceSection = document.getElementById("sources-section");
+
+    const historyPanel = document.getElementById("history-panel");
+    const historyList = document.getElementById("history-list");
+    const historyCount = document.getElementById("history-count");
+
+    const MODEL_STORAGE_KEY = "robot-rag.selected-model";
+
+    let sessionId = null;
+    let turns = [];
+    let busy = false;
+
+    function storageKey() {
+      return `robot-rag.session.${modelSelect.value}`;
+    }
+
+    function restoreSelectedModel() {
+      try {
+        const value = localStorage.getItem(MODEL_STORAGE_KEY);
+
+        if (value === "S8" || value === "Q5 Pro") {
+          modelSelect.value = value;
+        }
+      } catch {
+        // 浏览器存储不可用时，使用默认型号
+      }
+    }
+
+    function saveSelectedModel() {
+      try {
+        localStorage.setItem(
+          MODEL_STORAGE_KEY,
+          modelSelect.value
+        );
+      } catch {
+        // 当前页面仍可继续使用
+      }
+    }
+
+    function readStoredSession() {
+      try {
+        const value = localStorage.getItem(storageKey());
+
+        return value && /^[0-9a-f]{32}$/.test(value)
+          ? value
+          : null;
+
+      } catch {
+        return null;
+      }
+    }
+
+    function saveStoredSession(value) {
+      try {
+        if (value) {
+          localStorage.setItem(storageKey(), value);
+        } else {
+          localStorage.removeItem(storageKey());
+        }
+
+      } catch {
+        // 浏览器存储不可用时，当前页面保留内存中的编号
+      }
+    }
+
+    function setBusy(value) {
+      busy = value;
+
+      button.disabled = value;
+      newChatButton.disabled = value;
+      modelSelect.disabled = value;
+      questionInput.disabled = value;
+
+      button.textContent = value
+        ? "处理中……"
+        : "查询说明书";
+    }
+
+    function setStatus(message, isError = false) {
+      statusText.textContent = message;
+      statusText.className = isError ? "error" : "";
+    }
+
+    function updateSessionInfo() {
+      sessionInfo.textContent = sessionId
+        ? `${modelSelect.value} · 当前会话 · 最近显示 ${turns.length} 轮`
+        : `${modelSelect.value} · 新会话`;
+    }
+
+    function resetView() {
+      resultBox.hidden = true;
+      sourceSection.hidden = true;
+
+      historyPanel.hidden = true;
+      historyPanel.open = false;
+
+      progressPanel.hidden = true;
+
+      historyList.replaceChildren();
+      sourceList.replaceChildren();
+      progressList.replaceChildren();
+
+      answerQuestion.textContent = "";
+      answerText.textContent = "";
+      timingText.textContent = "";
+      historyCount.textContent = "0";
+
+      updateSessionInfo();
+    }
+
+    function addProgress(message, elapsed, state = "active") {
+      const previous = progressList.querySelector(".active");
+
+      if (previous) {
+        previous.classList.remove("active");
+      }
+
+      const item = document.createElement("li");
+      item.className = `progress-item ${state}`;
+
+      const time = document.createElement("span");
+      time.className = "progress-time";
+      time.textContent = `${elapsed.toFixed(2)} 秒`;
+
+      const text = document.createElement("span");
+      text.textContent = message;
+
+      item.append(time, text);
+      progressList.appendChild(item);
+
+      progressPanel.hidden = false;
+    }
+
+    function renderSources(container, sources) {
+      container.replaceChildren();
+
+      const items = Array.isArray(sources) ? sources : [];
+
+      for (const source of items) {
+        const item = document.createElement("li");
+        const description = document.createElement("div");
+
+        description.textContent =
+          `${source.id} · ${source.source} · PDF第${source.page}页`;
+
+        item.appendChild(description);
+
+        try {
+          const url = new URL(source.source_url);
+
+          if (
+            url.protocol === "https:" ||
+            url.protocol === "http:"
+          ) {
+            const link = document.createElement("a");
+
+            link.href = url.href;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "查看官方来源";
+
+            item.appendChild(link);
+          }
+
+        } catch {
+          // 地址无效时仍保留知识编号和页码
+        }
+
+        container.appendChild(item);
+      }
+
+      return items.length;
+    }
+
+    function renderLatest(turn) {
+      answerQuestion.textContent = `你的问题：${turn.question}`;
+      answerText.textContent = turn.answer;
+
+      const seconds = turn.timings?.total_seconds;
+
+      timingText.textContent = typeof seconds === "number"
+        ? `服务处理耗时：${seconds.toFixed(2)} 秒`
+        : "已恢复历史回答。";
+
+      sourceSection.hidden =
+        renderSources(sourceList, turn.sources) === 0;
+
+      resultBox.hidden = false;
+    }
+
+    function renderHistory() {
+      historyList.replaceChildren();
+
+      for (const turn of turns) {
+        const item = document.createElement("article");
+        item.className = "history-item";
+
+        const question = document.createElement("p");
+        question.className = "history-question";
+        question.textContent = `你：${turn.question}`;
+
+        const answer = document.createElement("p");
+        answer.className = "history-answer";
+        answer.textContent = `客服：${turn.answer}`;
+
+        item.append(question, answer);
+
+        if (
+          Array.isArray(turn.sources) &&
+          turn.sources.length > 0
+        ) {
+          const sources = document.createElement("ul");
+
+          renderSources(sources, turn.sources);
+          item.appendChild(sources);
+        }
+
+        historyList.appendChild(item);
+      }
+
+      historyCount.textContent = String(turns.length);
+      historyPanel.hidden = turns.length === 0;
+
+      updateSessionInfo();
+    }
+
+    async function readJsonResponse(response) {
+      let data;
+
+      try {
+        data = await response.json();
+
+      } catch {
+        throw new Error(
+          `服务未返回有效JSON，HTTP状态码：${response.status}。`
+        );
+      }
+
+      if (!response.ok) {
+        const message = typeof data.detail === "string"
+          ? data.detail
+          : "请求校验未通过，请检查输入。";
+
+        const error = new Error(message);
+        error.status = response.status;
+
+        throw error;
+      }
+
+      return data;
+    }
+
+    async function restoreSession() {
+      setBusy(true);
+
+      sessionId = readStoredSession();
+      turns = [];
+
+      resetView();
+
+      try {
+        if (!sessionId) {
+          setStatus("输入问题，开始新会话。");
+          return;
+        }
+
+        setStatus("正在恢复当前会话……");
+
+        const response = await fetch(
+          `/sessions/${encodeURIComponent(sessionId)}/history`,
+          { cache: "no-store" }
+        );
+
+        if (response.status === 404) {
+          sessionId = null;
+
+          saveStoredSession(null);
+          updateSessionInfo();
+
+          setStatus("原会话已不存在，可以开始新会话。");
+          return;
+        }
+
+        const data = await readJsonResponse(response);
+
+        const savedModel = String(
+          data.session?.product_model || ""
+        ).trim().toUpperCase();
+
+        if (savedModel !== modelSelect.value.toUpperCase()) {
+          throw new Error(
+            "会话型号不匹配，请点击新会话。"
+          );
+        }
+
+        if (!Array.isArray(data.history)) {
+          throw new Error("历史记录格式不正确。");
+        }
+
+        turns = data.history.slice(-100);
+
+        renderHistory();
+
+        if (turns.length > 0) {
+          renderLatest(turns[turns.length - 1]);
+        }
+
+        setStatus("当前会话已恢复，可以继续提问。");
+
+      } catch (error) {
+        setStatus(
+          `恢复失败：${error.message}`,
+          true
+        );
+
+      } finally {
+        setBusy(false);
+      }
+    }
+
+    function rememberSession(value) {
+      if (
+        typeof value !== "string" ||
+        !/^[0-9a-f]{32}$/.test(value)
+      ) {
+        return;
+      }
+
+      if (sessionId && sessionId !== value) {
+        throw new Error("返回的会话编号与当前会话不一致。");
+      }
+
+      sessionId = value;
+
+      saveStoredSession(sessionId);
+      updateSessionInfo();
+    }
+
+    // 解析一条完整的SSE事件
+    function parseEventFrame(frame) {
+      let eventName = "message";
+      const dataLines = [];
+
+      for (const line of frame.split("\n")) {
+        if (!line || line.startsWith(":")) {
+          continue;
+        }
+
+        const colon = line.indexOf(":");
+
+        if (colon < 0) {
+          continue;
+        }
+
+        const field = line.slice(0, colon);
+        let value = line.slice(colon + 1);
+
+        if (value.startsWith(" ")) {
+          value = value.slice(1);
+        }
+
+        if (field === "event") {
+          eventName = value;
+
+        } else if (field === "data") {
+          dataLines.push(value);
+        }
+      }
+
+      if (dataLines.length === 0) {
+        return null;
+      }
+
+      return {
+        event: eventName,
+        data: JSON.parse(dataLines.join("\n"))
+      };
+    }
+
+    // 网络块可能拆开中文字符，也可能包含多条事件
+    async function readEventStream(response, onEvent) {
+      if (!response.body) {
+        throw new Error("浏览器未提供可读取的响应流。");
+      }
+
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder("utf-8", { fatal: true });
+
+      let buffer = "";
+      let finished = false;
+
+      function processFrames() {
+        let boundary = buffer.indexOf("\n\n");
+
+        while (boundary >= 0) {
+          const frame = buffer.slice(0, boundary);
+          buffer = buffer.slice(boundary + 2);
+
+          const item = parseEventFrame(frame);
+
+          if (item) {
+            onEvent(item.event, item.data);
+          }
+
+          boundary = buffer.indexOf("\n\n");
+        }
+      }
+
+      try {
+        while (true) {
+          const { value, done } = await reader.read();
+
+          if (done) {
+            finished = true;
+
+            buffer += decoder.decode();
+            buffer = buffer.replace(/\r\n/g, "\n");
+
+            processFrames();
+            break;
+          }
+
+          buffer += decoder.decode(value, { stream: true });
+          buffer = buffer.replace(/\r\n/g, "\n");
+
+          processFrames();
+        }
+
+        if (buffer.trim()) {
+          throw new Error("连接结束时仍有未完成的事件。");
+        }
+
+      } finally {
+        if (!finished) {
+          try {
+            await reader.cancel();
+          } catch {
+            // 清理响应流
+          }
+        }
+
+        reader.releaseLock();
+      }
+    }
+
+    function showFinalResult(data) {
+      if (
+        typeof data.answer !== "string" ||
+        typeof data.session_id !== "string" ||
+        !/^[0-9a-f]{32}$/.test(data.session_id)
+      ) {
+        throw new Error("最终结果格式不正确。");
+      }
+
+      rememberSession(data.session_id);
+
+      const turn = {
+        id: data.turn_id,
+        question: data.question,
+        resolved_question: data.resolved_question,
+        answer: data.answer,
+        status: data.status,
+        sources: data.sources,
+        timings: data.timings
+      };
+
+      if (!turns.some(item => item.id === turn.id)) {
+        turns.push(turn);
+      }
+
+      turns = turns.slice(-100);
+
+      renderLatest(turn);
+      renderHistory();
+
+      questionInput.value = "";
+
+      const messages = {
+        answered: "回答完成，可以继续追问。",
+        clarification: "请补充信息，然后继续提交。",
+        refused: "现有资料不足，请查看回答。",
+        no_results: "没有找到相关资料，请查看回答。"
+      };
+
+      setStatus(
+        messages[data.status] || "处理完成。"
+      );
+    }
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+
+      if (busy) {
+        return;
+      }
+
+      const question = questionInput.value.trim();
+
+      if (!question) {
+        setStatus("请先填写问题。", true);
+        return;
+      }
+
+      setBusy(true);
+      setStatus("正在连接问答服务……");
+
+      resultBox.hidden = true;
+
+      progressList.replaceChildren();
+      progressPanel.hidden = false;
+
+      const started = performance.now();
+      let receivedResult = false;
+
+      function elapsedSeconds() {
+        return (performance.now() - started) / 1000;
+      }
+
+      try {
+        const response = await fetch("/chat/stream", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "text/event-stream"
+          },
+          body: JSON.stringify({
+            product_model: modelSelect.value,
+            question: question,
+            session_id: sessionId
+          })
+        });
+
+        // 输入校验等错误可能在流建立前返回JSON
+        if (!response.ok) {
+          await readJsonResponse(response);
+        }
+
+        const contentType =
+          response.headers.get("Content-Type") || "";
+
+        if (!contentType.includes("text/event-stream")) {
+          throw new Error("服务没有返回SSE事件流。");
+        }
+
+        await readEventStream(response, (eventName, data) => {
+          if (receivedResult) {
+            return;
+          }
+
+          if (!data || typeof data !== "object") {
+            throw new Error("事件数据格式不正确。");
+          }
+
+          if (eventName === "progress") {
+            // 会话创建后立即记住编号，便于后续恢复
+            rememberSession(data.session_id);
+
+            const message = typeof data.message === "string"
+              ? data.message
+              : "正在处理……";
+
+            addProgress(message, elapsedSeconds());
+            setStatus(message);
+
+          } else if (eventName === "result") {
+            showFinalResult(data);
+            receivedResult = true;
+
+            addProgress(
+              "本轮处理完成，结果已保存。",
+              elapsedSeconds(),
+              "done"
+            );
+
+          } else if (eventName === "error") {
+            const error = new Error(
+              data.message || "服务处理失败。"
+            );
+
+            error.status = data.code;
+
+            throw error;
+          }
+        });
+
+        if (!receivedResult) {
+          throw new Error("连接已结束，但没有收到最终结果。");
+        }
+
+      } catch (error) {
+        // 有效最终结果已经收到时，不因之后的连接关闭覆盖成功状态
+        if (!receivedResult) {
+          addProgress(
+            "本轮处理未完成。",
+            elapsedSeconds(),
+            "error"
+          );
+
+          setStatus(
+            `处理未完成：${error.message} ` +
+            "可先刷新核对历史记录，再决定是否重试。",
+            true
+          );
+        }
+
+      } finally {
+        setBusy(false);
+      }
+    });
+
+    newChatButton.addEventListener("click", () => {
+      if (busy) {
+        return;
+      }
+
+      sessionId = null;
+      turns = [];
+
+      saveStoredSession(null);
+      resetView();
+
+      questionInput.value = "";
+      questionInput.focus();
+
+      setStatus(
+        "已开始新会话，请完整描述第一个问题。"
+      );
+    });
+
+    modelSelect.addEventListener("change", () => {
+      saveSelectedModel();
+      restoreSession();
+    });
+
+    restoreSelectedModel();
+    restoreSession();
+  </script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "kind": "aggregate_only_not_original_run_report",
+  "source_report": "service_acceptance_20261223_142839_304049.json",
+  "source_report_sha256": "91aaf2316fd117506438e30af0e909ef9b78ae1c595e26d900dff0dbfeee54a0",
+  "dataset_sha256": "146a1d477ba0647ed3fa8cff829b2b92cadb746d1c5e67481a1717d7040e5d64",
+  "knowledge_sha256": "2f20872e3ff2964328fdd435421ef97943715beade47e94957056751daa35de1",
+  "original_run_complete": true,
+  "original_run_summary": {
+    "answered": {
+      "planned": 80,
+      "completed": 80,
+      "status_matched": 78,
+      "auto_checks_passed": 78
+    },
+    "refused": {
+      "planned": 10,
+      "completed": 10,
+      "status_matched": 10,
+      "auto_checks_passed": 10
+    },
+    "clarification": {
+      "planned": 10,
+      "completed": 10,
+      "status_matched": 10,
+      "auto_checks_passed": 10
+    }
+  },
+  "original_run_api_success": 100,
+  "original_run_auto_check_passes": 98,
+  "false_refusal_ids": [
+    "TEST007",
+    "TEST044"
+  ],
+  "content_review_flags": [
+    "TEST025",
+    "TEST037",
+    "TEST038",
+    "TEST039",
+    "TEST064",
+    "TEST075"
+  ],
+  "review_method": "AI-assisted review against provided extracted knowledge; not independent human grading",
+  "post_prompt_regression": {
+    "cases": 6,
+    "evidence": "Developer screenshots and final text feedback; not a new full acceptance run"
+  },
+  "caution": "Automatic checks are not answer correctness. Original per-session responses are not published."
+}
